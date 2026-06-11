@@ -1,0 +1,27 @@
+{
+  "name": "newdawn-real-shop-pro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "New Dawn Minecraft Store: real accounts, PayOS, PostgreSQL, RCON delivery.",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js",
+    "db:init": "node server/migrate.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@payos/node": "^2.0.5",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.19.2",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "pg": "^8.13.1",
+    "rcon-client": "^4.2.5"
+  }
+}

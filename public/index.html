@@ -1,0 +1,2148 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="New Dawn Store - Premium Minecraft server store concept." />
+  <title>New Dawn Store - Premium Minecraft Network</title>
+  <style>
+    :root{
+      --bg:#070814;--bg2:#10172d;--card:rgba(255,255,255,.085);--card2:rgba(255,255,255,.052);--line:rgba(255,255,255,.13);--line2:rgba(255,211,107,.28);--text:#fff;--muted:rgba(255,255,255,.67);--muted2:rgba(255,255,255,.48);--gold:#ffd36b;--gold2:#ffb332;--orange:#ff7424;--green:#68ff91;--red:#ff5b5b;--blue:#5f97ff;--shadow:0 24px 80px rgba(0,0,0,.28);--radius:28px;--radius2:38px;
+    }
+    [data-theme="light"]{--bg:#fff8eb;--bg2:#ffe8bd;--card:rgba(255,255,255,.72);--card2:rgba(255,255,255,.5);--line:rgba(69,38,8,.14);--text:#1c1409;--muted:rgba(28,20,9,.7);--muted2:rgba(28,20,9,.5);--shadow:0 24px 80px rgba(122,70,10,.14)}
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Inter,Arial,Helvetica,sans-serif}
+    html{scroll-behavior:smooth}body{min-height:100vh;background:var(--bg);color:var(--text);overflow-x:hidden;transition:.25s background,.25s color}body.no-scroll{overflow:hidden}
+    body:before{content:"";position:fixed;inset:0;background:radial-gradient(circle at 20% 5%,rgba(255,207,89,.42),transparent 26%),radial-gradient(circle at 80% 18%,rgba(255,93,26,.25),transparent 24%),radial-gradient(circle at 50% 88%,rgba(65,132,255,.16),transparent 33%),linear-gradient(135deg,var(--bg) 0%,var(--bg2) 48%,#351604 100%);z-index:-5}body:after{content:"";position:fixed;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:52px 52px;mask-image:linear-gradient(to bottom,#000,transparent 82%);z-index:-4}.sun{position:fixed;width:680px;height:680px;right:-250px;top:-250px;border-radius:50%;background:rgba(255,185,46,.32);filter:blur(95px);z-index:-3}.beam{position:fixed;inset:-30%;background:conic-gradient(from 160deg at 50% 50%,transparent,rgba(255,183,49,.12),transparent,rgba(95,151,255,.08),transparent);filter:blur(34px);animation:spin 22s linear infinite;z-index:-2;opacity:.9}@keyframes spin{to{transform:rotate(360deg)}}#particles{position:fixed;inset:0;pointer-events:none;z-index:-1}.particle{position:absolute;width:4px;height:4px;border-radius:50%;background:rgba(255,213,107,.75);box-shadow:0 0 16px rgba(255,213,107,.8);animation:floatUp linear infinite}@keyframes floatUp{0%{transform:translateY(20px) scale(.6);opacity:0}15%{opacity:1}100%{transform:translateY(-110vh) scale(1.2);opacity:0}}
+    .wrap{width:min(1240px,92%);margin:0 auto}.glass{border-radius:var(--radius);border:1px solid var(--line);background:linear-gradient(180deg,var(--card),var(--card2));backdrop-filter:blur(16px);box-shadow:var(--shadow)}.topbar{background:rgba(255,190,61,.11);border-bottom:1px solid rgba(255,211,107,.18);backdrop-filter:blur(16px)}.topbar-inner{width:min(1240px,92%);margin:0 auto;padding:10px 0;display:flex;justify-content:space-between;align-items:center;gap:14px;color:var(--muted);font-weight:800;font-size:14px}.top-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.pill{border:1px solid var(--line);background:rgba(255,255,255,.075);padding:9px 13px;border-radius:999px;color:var(--text);text-decoration:none;cursor:pointer;font-weight:900}.pill:hover{border-color:var(--line2);color:var(--gold)}header{position:sticky;top:0;z-index:30;background:rgba(7,8,20,.72);border-bottom:1px solid rgba(255,255,255,.09);backdrop-filter:blur(20px)}[data-theme="light"] header{background:rgba(255,248,235,.7)}.nav{width:min(1240px,92%);margin:0 auto;padding:18px 0;display:flex;align-items:center;justify-content:space-between;gap:18px}.logo{display:flex;align-items:center;gap:13px;font-weight:1000;letter-spacing:1px;font-size:22px}.logo-badge{width:48px;height:48px;border-radius:17px;background:linear-gradient(135deg,#fff3b6,#ffb731 55%,#ff6422);display:grid;place-items:center;color:#241104;box-shadow:0 0 34px rgba(255,177,50,.6)}nav.menu{display:flex;gap:8px;align-items:center;background:rgba(255,255,255,.06);border:1px solid var(--line);padding:8px;border-radius:999px}nav.menu a{padding:10px 15px;border-radius:999px;color:var(--muted);text-decoration:none;font-weight:900;font-size:14px;transition:.2s}nav.menu a:hover,nav.menu a.active{background:rgba(255,194,64,.15);color:var(--gold)}.nav-actions{display:flex;gap:10px;align-items:center}.hamb{display:none}.btn{border:none;cursor:pointer;padding:13px 20px;border-radius:999px;font-weight:1000;color:#241204;background:linear-gradient(135deg,#fff0b0,#ffb332 45%,#ff7424);box-shadow:0 14px 42px rgba(255,140,42,.36);transition:.22s;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap}.btn:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 20px 54px rgba(255,140,42,.52)}.btn.ghost{color:var(--text);background:rgba(255,255,255,.08);border:1px solid var(--line);box-shadow:none}.btn.small{padding:10px 14px;font-size:13px}.cart-btn{position:relative}.cart-count{position:absolute;right:-6px;top:-7px;background:var(--red);color:#fff;font-size:11px;min-width:20px;height:20px;border-radius:99px;display:grid;place-items:center;border:2px solid var(--bg)}
+    .hero{padding:58px 0 34px;display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:stretch}.hero-card{border-radius:var(--radius2);border:1px solid var(--line);background:linear-gradient(180deg,var(--card),var(--card2));backdrop-filter:blur(18px);box-shadow:var(--shadow);overflow:hidden}.hero-main{padding:42px;position:relative;min-height:560px;display:flex;flex-direction:column;justify-content:space-between}.slide{position:absolute;inset:0;opacity:0;transition:opacity .8s;background-size:cover;background-position:center;z-index:-3}.slide.active{opacity:1}.slide:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.68),rgba(0,0,0,.12)),radial-gradient(circle at 50% 24%,rgba(255,220,112,.44),transparent 22%)}.hero-main:after{content:"NEW DAWN EXCLUSIVE";position:absolute;right:-95px;top:78px;transform:rotate(34deg);background:linear-gradient(135deg,#fff0b0,#ff9a25);color:#2a1204;font-weight:1000;letter-spacing:2px;padding:13px 110px;box-shadow:0 16px 45px rgba(0,0,0,.35)}.kicker{display:inline-flex;width:max-content;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;background:rgba(255,211,107,.13);border:1px solid rgba(255,211,107,.28);color:#ffe5a0;font-weight:1000}.hero h1{font-size:clamp(48px,7.8vw,96px);line-height:.9;letter-spacing:-4px;max-width:720px}.hero h1 span{background:linear-gradient(135deg,#fff,#fff0b0 25%,#ffb832 65%,#ff6020);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 0 24px rgba(255,169,40,.25))}.hero p{color:rgba(255,255,255,.8);line-height:1.7;font-size:18px;max-width:650px}.hero-bottom{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.ipbox{display:flex;align-items:center;gap:12px;background:rgba(7,8,20,.72);border:1px solid rgba(255,255,255,.14);padding:12px;border-radius:22px}.ip{font-weight:1000;font-size:17px;padding:0 10px;color:#fff}.dots{display:flex;gap:8px;margin-top:16px}.slider-dot{width:34px;height:7px;border-radius:999px;border:0;background:rgba(255,255,255,.28);cursor:pointer}.slider-dot.active{background:var(--gold)}.side{display:grid;gap:18px}.status{padding:26px}.status-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.online{display:inline-flex;align-items:center;gap:8px;color:#8dffb0;font-weight:1000}.dot{width:10px;height:10px;background:var(--green);border-radius:50%;box-shadow:0 0 18px var(--green)}.server-name{font-size:15px;color:var(--muted2);font-weight:900}.player{font-size:42px;color:var(--gold);font-weight:1000;margin-bottom:12px}.bar{height:12px;background:rgba(255,255,255,.09);border-radius:999px;overflow:hidden}.bar span{display:block;height:100%;width:47%;border-radius:999px;background:linear-gradient(90deg,#ffcf59,#ff7322);transition:.3s}.login-card{padding:26px;display:grid;gap:14px}.login-card h2{font-size:28px}.login-card p,.muted{color:var(--muted);line-height:1.6}.mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.mini{padding:22px}.mini strong{display:block;font-size:24px;color:var(--gold)}.mini small{color:var(--muted);font-weight:800}
+    section{padding:44px 0 0}.section-title{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:22px}.section-title h2{font-size:clamp(30px,4vw,48px);letter-spacing:-1.5px}.section-title p{color:var(--muted);line-height:1.6}.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}.filter{padding:11px 15px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:var(--text);font-weight:900;cursor:pointer}.filter.active,.filter:hover{border-color:var(--line2);color:var(--gold);background:rgba(255,200,73,.12)}.store-layout{display:grid;grid-template-columns:260px 1fr 300px;gap:20px;align-items:start}.panel,.product,.rank-card{border-radius:var(--radius);border:1px solid var(--line);background:linear-gradient(180deg,var(--card),var(--card2));backdrop-filter:blur(16px);box-shadow:var(--shadow)}.panel{padding:22px}.panel h3{margin-bottom:14px;color:#ffe0a0}.cat{display:flex;align-items:center;justify-content:space-between;padding:13px 14px;border-radius:16px;color:var(--muted);text-decoration:none;font-weight:900;margin-bottom:8px;background:rgba(255,255,255,.045);transition:.2s;cursor:pointer}.cat:hover,.cat.active{background:rgba(255,200,73,.14);color:var(--gold)}.products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.product{overflow:hidden;transition:.25s;position:relative}.product.hide{display:none}.product.reveal{animation:pop .28s ease}@keyframes pop{from{transform:scale(.96);opacity:.3}to{transform:scale(1);opacity:1}}.product:hover{transform:translateY(-7px);border-color:rgba(255,211,107,.35)}.tag{position:absolute;top:15px;left:15px;z-index:3;background:linear-gradient(135deg,#ffefaa,#ff9825);color:#261204;font-weight:1000;padding:8px 12px;border-radius:999px;font-size:12px}.p-img{height:170px;background:radial-gradient(circle at 50% 25%,rgba(255,210,92,.8),transparent 28%),linear-gradient(135deg,rgba(255,150,38,.28),rgba(53,111,203,.18));display:grid;place-items:center;font-size:72px}.p-body{padding:22px}.p-body h3{font-size:22px;margin-bottom:8px}.price{font-size:28px;color:var(--gold);font-weight:1000;margin:14px 0}.p-body p{color:var(--muted);line-height:1.55;font-size:14px}.buy{width:100%;margin-top:12px}.product-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px}.sidebar{display:grid;gap:20px}.goal h3,.customer h3,.payments h3,.gift h3{color:#ffe0a0;margin-bottom:12px}.goal-percent{display:flex;justify-content:space-between;color:var(--muted);font-weight:900;margin:10px 0}.avatar-row{display:flex;align-items:center;gap:12px;margin-top:14px}.avatar{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,#ffcf59,#ff7424);display:grid;place-items:center;color:#241204;font-weight:1000}.pay{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.08)}.pay:last-child{border-bottom:none}.pay b{display:block}.pay small{color:var(--muted2)}.gift input,.search{width:100%;padding:14px 15px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.07);color:var(--text);font-weight:800;margin:8px 0 12px;outline:none}.search{margin:0 0 18px}.exclusive{display:grid;grid-template-columns:1fr 1fr;gap:20px}.rank-card{padding:32px;position:relative;overflow:hidden}.rank-card:before{content:"";position:absolute;width:190px;height:190px;border-radius:50%;background:rgba(255,192,55,.15);filter:blur(25px);right:-60px;top:-60px}.rank-card h3{font-size:30px}.rank-card ul{list-style:none;display:grid;gap:12px;margin:18px 0;color:var(--muted)}.rank-card li:before{content:"✦ ";color:var(--gold)}.rank-card.king{border-color:rgba(255,211,107,.42);box-shadow:0 28px 90px rgba(255,147,31,.18)}.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.time-card{padding:24px}.time-card b{color:var(--gold);display:block;margin-bottom:8px}.notice{margin:48px 0 72px;padding:30px;border-radius:28px;background:rgba(255,255,255,.075);border:1px solid var(--line);color:var(--muted);line-height:1.75}.notice b{color:#ffe0a0}footer{padding:35px 0;border-top:1px solid rgba(255,255,255,.08);color:var(--muted2);text-align:center}.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(120px);background:#fff;color:#241204;padding:14px 20px;border-radius:999px;font-weight:1000;box-shadow:0 18px 45px rgba(0,0,0,.32);transition:.25s;z-index:99}.toast.show{transform:translateX(-50%) translateY(0)}
+    .drawer,.modal{position:fixed;inset:0;z-index:80;pointer-events:none}.drawer:before,.modal:before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.58);opacity:0;transition:.25s}.drawer.open,.modal.open{pointer-events:auto}.drawer.open:before,.modal.open:before{opacity:1}.cart-panel{position:absolute;right:0;top:0;height:100%;width:min(430px,92%);background:#090b18;border-left:1px solid rgba(255,255,255,.12);padding:24px;transform:translateX(105%);transition:.28s;display:flex;flex-direction:column;gap:18px}.drawer.open .cart-panel{transform:translateX(0)}.cart-head,.modal-head{display:flex;align-items:center;justify-content:space-between;gap:16px}.x{width:40px;height:40px;border-radius:14px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.08);color:#fff;font-weight:1000;cursor:pointer}.cart-items{display:grid;gap:12px;overflow:auto;flex:1}.cart-item{display:grid;grid-template-columns:54px 1fr auto;gap:12px;align-items:center;padding:12px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}.cart-icon{width:54px;height:54px;border-radius:16px;background:linear-gradient(135deg,#ffcf59,#ff7424);display:grid;place-items:center;font-size:26px}.cart-total{padding:18px;border-radius:20px;background:rgba(255,211,107,.1);border:1px solid rgba(255,211,107,.2)}.modal-box{position:absolute;left:50%;top:50%;transform:translate(-50%,-44%) scale(.96);width:min(720px,92%);max-height:86vh;overflow:auto;background:#090b18;border:1px solid rgba(255,255,255,.14);border-radius:30px;padding:26px;opacity:0;transition:.25s}.modal.open .modal-box{opacity:1;transform:translate(-50%,-50%) scale(1)}.modal-content{display:grid;grid-template-columns:180px 1fr;gap:22px;margin-top:18px}.modal-icon{height:180px;border-radius:24px;background:radial-gradient(circle at 50% 20%,rgba(255,210,92,.8),transparent 35%),linear-gradient(135deg,rgba(255,150,38,.3),rgba(53,111,203,.2));display:grid;place-items:center;font-size:78px}.modal-content ul{margin:12px 0 18px;padding-left:20px;color:rgba(255,255,255,.72);line-height:1.8}.login-modal .modal-content{grid-template-columns:1fr}.login-grid{display:grid;gap:12px}.login-grid input{padding:15px;border-radius:16px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.07);color:#fff;outline:none;font-weight:900}.reveal-on-scroll{opacity:0;transform:translateY(22px);transition:.55s}.reveal-on-scroll.visible{opacity:1;transform:translateY(0)}
+    @media(max-width:1100px){.hero{grid-template-columns:1fr}.store-layout{grid-template-columns:1fr}.products{grid-template-columns:repeat(2,1fr)}.sidebar{grid-template-columns:repeat(2,1fr)}}@media(max-width:760px){nav.menu{position:fixed;top:84px;left:4%;right:4%;border-radius:24px;display:none;flex-direction:column;align-items:stretch;background:rgba(8,10,23,.96);padding:14px}.menu.open{display:flex}.hamb{display:inline-flex}.topbar-inner{flex-direction:column;align-items:flex-start}.hero-main{min-height:590px;padding:30px}.hero h1{letter-spacing:-3px}.products,.exclusive,.mini-grid,.sidebar,.timeline{grid-template-columns:1fr}.section-title{display:block}.ipbox,.btn{width:100%}.ipbox{justify-content:space-between}.hero-main:after{display:none}.modal-content{grid-template-columns:1fr}.nav-actions .theme-text{display:none}}@media(max-width:480px){.logo span{font-size:16px}.logo-badge{width:42px;height:42px}.p-img{height:145px}.hero h1{font-size:45px}.cart-panel{width:100%}}
+  
+/* ===== NEW DAWN ULTRA VIP UPGRADE PACK ===== */
+:root{
+  --vip-cyan:#55f7ff;
+  --vip-pink:#ff5bd8;
+  --vip-purple:#936bff;
+  --vip-lime:#76ff9f;
+}
+html{scroll-padding-top:100px}
+body{
+  background:#050510;
+}
+body::selection{background:var(--gold);color:#251204}
+body:before{
+  background:
+    radial-gradient(circle at 13% 8%,rgba(255,215,106,.48),transparent 23%),
+    radial-gradient(circle at 86% 15%,rgba(85,247,255,.23),transparent 25%),
+    radial-gradient(circle at 50% 94%,rgba(255,91,216,.18),transparent 34%),
+    linear-gradient(145deg,var(--bg) 0%,#07142b 48%,#381303 100%) !important;
+}
+body:after{background-size:64px 64px;opacity:.9}
+.vip-loader{
+  position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#050510;
+  animation:vipLoaderOut .85s ease 1.75s forwards;
+}
+.vip-loader::before{
+  content:"";position:absolute;inset:-30%;
+  background:conic-gradient(from 210deg,transparent,rgba(255,215,106,.2),transparent,rgba(85,247,255,.18),transparent,rgba(255,91,216,.14),transparent);
+  filter:blur(50px);animation:spin 8s linear infinite;
+}
+.vip-loader-card{
+  position:relative;width:168px;height:168px;border-radius:48px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#fff7bd,#ffb32f 45%,#55f7ff 75%,#ff5bd8);
+  box-shadow:0 0 120px rgba(255,183,54,.62), inset 0 0 40px rgba(255,255,255,.28);
+  animation:vipPulse 1.1s ease-in-out infinite;
+}
+.vip-loader-card span{font-size:72px;filter:drop-shadow(0 0 18px rgba(255,255,255,.5))}
+.vip-loader-text{
+  position:absolute;margin-top:245px;letter-spacing:5px;font-size:13px;font-weight:1000;color:rgba(255,255,255,.78);
+  animation:vipText 1.1s infinite;
+}
+@keyframes vipPulse{50%{transform:scale(1.08) rotate(7deg)}}
+@keyframes vipText{50%{opacity:.42}}
+@keyframes vipLoaderOut{to{opacity:0;visibility:hidden;pointer-events:none}}
+
+#vip-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.vip-noise{
+  pointer-events:none;position:fixed;inset:0;z-index:-1;opacity:.11;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 250 250' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='250' height='250' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
+}
+.vip-orb{position:fixed;width:480px;height:480px;border-radius:50%;filter:blur(88px);opacity:.34;z-index:-2;animation:vipOrb 10s ease-in-out infinite alternate}
+.vip-orb.o1{left:-190px;top:130px;background:var(--gold)}
+.vip-orb.o2{right:-190px;top:250px;background:var(--vip-cyan);animation-delay:-3s}
+.vip-orb.o3{left:40%;bottom:-230px;background:var(--vip-pink);animation-delay:-5s}
+@keyframes vipOrb{to{transform:translate(70px,-55px) scale(1.15)}}
+
+.topbar{background:linear-gradient(90deg,rgba(255,215,106,.14),rgba(85,247,255,.10),rgba(255,91,216,.12));}
+.logo-badge,.avatar,.cart-icon{
+  background:linear-gradient(135deg,#fff7bd,#ffb32f 48%,#55f7ff 76%,#ff5bd8) !important;
+}
+.btn:not(.ghost), .tag{
+  background:linear-gradient(135deg,#fff7bd,#ffb32f 45%,#55f7ff 78%,#ff5bd8) !important;
+}
+.btn{
+  position:relative;overflow:hidden;
+}
+.btn::after{
+  content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent,rgba(255,255,255,.38),transparent);
+  transform:translateX(-120%);transition:.45s;
+}
+.btn:hover::after{transform:translateX(120%)}
+.glass,.panel,.product,.rank-card,.hero-card{
+  border-color:rgba(255,255,255,.16) !important;
+}
+.panel:hover,.product:hover,.rank-card:hover,.hero-card:hover{
+  border-color:rgba(255,215,106,.38) !important;
+}
+.hero-main{
+  box-shadow:0 35px 150px rgba(255,145,34,.18), var(--shadow);
+}
+.hero-main:before{
+  content:"";position:absolute;inset:0;z-index:-2;
+  background:radial-gradient(circle at 50% 15%,rgba(255,215,106,.20),transparent 25%),radial-gradient(circle at 15% 75%,rgba(85,247,255,.13),transparent 28%),radial-gradient(circle at 85% 75%,rgba(255,91,216,.13),transparent 30%);
+  pointer-events:none;
+}
+.hero h1 span{
+  background:linear-gradient(135deg,#fff,#fff6bd 24%,#ffb032 56%,#55f7ff 86%,#ff5bd8) !important;
+  -webkit-background-clip:text !important;color:transparent !important;
+}
+.vip-ribbon{
+  position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.14);border-radius:24px;
+  background:linear-gradient(90deg,rgba(255,215,106,.16),rgba(85,247,255,.10),rgba(255,91,216,.14));
+  padding:14px 18px;margin:22px 0;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+.vip-ribbon b{color:#fff6bd}
+.vip-ribbon small{color:var(--muted);font-weight:900}
+.vip-tools{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
+.vip-tool{padding:16px;border-radius:22px;background:rgba(255,255,255,.065);border:1px solid rgba(255,255,255,.12);transition:.25s;cursor:pointer}
+.vip-tool:hover{transform:translateY(-5px);border-color:rgba(255,215,106,.34);background:rgba(255,255,255,.095)}
+.vip-tool b{display:block;color:#fff1b0;margin-bottom:4px}
+.vip-tool small{color:var(--muted)}
+.vip-floating{
+  position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:70;display:grid;gap:10px;
+}
+.vip-floating button{
+  width:52px;height:52px;border-radius:18px;border:1px solid rgba(255,255,255,.15);background:rgba(8,10,23,.72);backdrop-filter:blur(18px);
+  color:#fff;font-size:20px;cursor:pointer;box-shadow:0 18px 55px rgba(0,0,0,.22);transition:.22s;
+}
+.vip-floating button:hover{transform:translateX(-4px) scale(1.05);border-color:rgba(255,215,106,.36)}
+.vip-progress{position:fixed;left:0;top:0;height:4px;width:0;background:linear-gradient(90deg,var(--gold),var(--vip-cyan),var(--vip-pink));z-index:999}
+.vip-trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}
+.vip-trust{padding:18px;border-radius:22px;background:rgba(255,255,255,.065);border:1px solid rgba(255,255,255,.12)}
+.vip-trust b{display:block;color:#fff1b0;margin-bottom:5px}.vip-trust small{color:var(--muted)}
+.product{
+  transform-style:preserve-3d;
+}
+.product::after{
+  content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.18),transparent 34%);
+  opacity:0;transition:.2s;
+}
+.product:hover::after{opacity:1}
+.p-img{position:relative;overflow:hidden}
+.p-img::after{
+  content:"";position:absolute;inset:-40%;background:conic-gradient(from 0deg,transparent,rgba(255,255,255,.20),transparent);
+  animation:spin 5s linear infinite;
+}
+.p-img{font-size:76px}
+.drawer.open .cart-panel,.modal.open .modal-box{box-shadow:0 0 100px rgba(85,247,255,.13),0 0 130px rgba(255,91,216,.10)}
+.vip-commandbar{
+  position:fixed;left:50%;top:86px;transform:translateX(-50%) translateY(-20px);opacity:0;pointer-events:none;
+  width:min(720px,92%);z-index:150;background:rgba(8,10,23,.92);backdrop-filter:blur(24px);
+  border:1px solid rgba(255,255,255,.16);border-radius:24px;padding:14px;box-shadow:0 35px 120px rgba(0,0,0,.44);
+  transition:.25s;
+}
+.vip-commandbar.open{opacity:1;pointer-events:auto;transform:translateX(-50%) translateY(0)}
+.vip-commandbar input{width:100%;padding:15px 16px;border-radius:18px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.07);color:#fff;font-weight:900;outline:none}
+.vip-commandbar p{font-size:13px;margin-top:8px;color:var(--muted)}
+@media(max-width:900px){
+  .vip-tools,.vip-trust-grid{grid-template-columns:repeat(2,1fr)}
+  .vip-floating{display:none}
+}
+@media(max-width:520px){
+  .vip-tools,.vip-trust-grid{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation:none!important;transition:none!important}
+}
+
+
+/* ===== NEW DAWN OMEGA MAX EXPANSION ===== */
+:root{
+  --omega-dark:#030312;
+  --omega-glass:rgba(255,255,255,.095);
+  --omega-border:rgba(255,255,255,.18);
+  --omega-rainbow:linear-gradient(135deg,#fff7bd,#ffb32f 36%,#55f7ff 68%,#ff5bd8 100%);
+}
+body{
+  cursor:default;
+}
+.omega-cursor{
+  position:fixed;width:280px;height:280px;border-radius:50%;pointer-events:none;z-index:1;
+  background:radial-gradient(circle,rgba(255,215,106,.16),rgba(85,247,255,.10),transparent 68%);
+  filter:blur(20px);transform:translate(-50%,-50%);mix-blend-mode:screen;opacity:.85;
+}
+.omega-spotlight{
+  position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(circle at var(--sx,50%) var(--sy,50%),rgba(255,255,255,.08),transparent 22%);
+}
+.omega-announcement{
+  position:relative;overflow:hidden;border-bottom:1px solid rgba(255,255,255,.11);
+  background:linear-gradient(90deg,rgba(255,215,106,.18),rgba(85,247,255,.10),rgba(255,91,216,.14));
+}
+.omega-marquee{display:flex;gap:42px;white-space:nowrap;animation:omegaMarquee 28s linear infinite;padding:11px 0;color:rgba(255,255,255,.82);font-weight:1000}
+.omega-marquee span{display:inline-flex;gap:8px;align-items:center}
+@keyframes omegaMarquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+.omega-dock{
+  position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:120;
+  display:flex;gap:10px;padding:10px;border-radius:999px;background:rgba(5,5,18,.72);
+  border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(22px);box-shadow:0 24px 90px rgba(0,0,0,.42);
+}
+.omega-dock button,.omega-dock a{
+  width:46px;height:46px;border-radius:17px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.075);
+  color:#fff;font-size:19px;display:grid;place-items:center;text-decoration:none;cursor:pointer;transition:.2s;
+}
+.omega-dock button:hover,.omega-dock a:hover{transform:translateY(-5px);background:var(--omega-rainbow);color:#1d0b02}
+
+.omega-ai{
+  position:fixed;right:22px;bottom:92px;width:min(390px,calc(100% - 44px));z-index:130;display:none;
+  border-radius:32px;overflow:hidden;background:rgba(8,10,24,.88);border:1px solid rgba(255,255,255,.16);
+  backdrop-filter:blur(24px);box-shadow:0 35px 120px rgba(0,0,0,.48);
+}
+.omega-ai.open{display:block;animation:omegaPop .25s ease}
+@keyframes omegaPop{from{opacity:0;transform:translateY(15px) scale(.96)}to{opacity:1;transform:none}}
+.omega-ai-head{padding:18px 20px;display:flex;justify-content:space-between;align-items:center;background:linear-gradient(90deg,rgba(255,215,106,.18),rgba(85,247,255,.10))}
+.omega-ai-body{padding:18px;display:grid;gap:12px;max-height:390px;overflow:auto}
+.omega-msg{padding:13px 14px;border-radius:18px;background:rgba(255,255,255,.07);color:var(--muted);line-height:1.55}
+.omega-msg.bot{border:1px solid rgba(255,215,106,.20)}
+.omega-ai-input{display:grid;grid-template-columns:1fr auto;gap:10px;padding:14px;border-top:1px solid rgba(255,255,255,.1)}
+.omega-ai-input input{border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.07);color:#fff;border-radius:17px;padding:13px 14px;outline:none;font-weight:900}
+
+.omega-mega{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:18px;margin-top:20px;
+}
+.omega-mega-card{
+  padding:24px;border-radius:30px;background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,.045));
+  border:1px solid rgba(255,255,255,.14);position:relative;overflow:hidden;
+}
+.omega-mega-card:before{
+  content:"";position:absolute;right:-70px;top:-80px;width:190px;height:190px;border-radius:50%;
+  background:rgba(85,247,255,.12);filter:blur(25px);
+}
+.omega-mega-card h3{font-size:28px;margin-bottom:10px;color:#fff4bd}
+.omega-list{display:grid;gap:11px;margin-top:14px}
+.omega-list div{display:flex;justify-content:space-between;gap:12px;padding:12px;border-radius:16px;background:rgba(255,255,255,.06);color:var(--muted)}
+.omega-list b{color:#fff}
+
+.omega-deal{
+  display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;padding:22px;border-radius:30px;margin:22px 0;
+  background:radial-gradient(circle at 12% 20%,rgba(255,215,106,.25),transparent 28%),linear-gradient(90deg,rgba(255,255,255,.10),rgba(255,255,255,.045));
+  border:1px solid rgba(255,255,255,.16);box-shadow:var(--shadow)
+}
+.omega-countdown{display:flex;gap:8px}
+.omega-time{min-width:62px;text-align:center;border-radius:18px;padding:11px;background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.12)}
+.omega-time b{font-size:23px;color:var(--gold);display:block}
+.omega-time small{color:var(--muted);font-weight:900}
+
+.omega-compare{
+  overflow:auto;padding:28px;border-radius:34px;background:linear-gradient(180deg,rgba(255,255,255,.095),rgba(255,255,255,.045));
+  border:1px solid rgba(255,255,255,.15);box-shadow:var(--shadow)
+}
+.omega-compare table{min-width:760px;width:100%;border-collapse:collapse}
+.omega-compare th,.omega-compare td{padding:16px;border-bottom:1px solid rgba(255,255,255,.1);text-align:center}
+.omega-compare th:first-child,.omega-compare td:first-child{text-align:left}
+.omega-compare th{color:#fff4bd}
+.omega-check{color:var(--green);font-weight:1000}
+.omega-no{color:rgba(255,255,255,.35)}
+
+.omega-faq{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.omega-faq details{padding:22px;border-radius:28px;background:rgba(255,255,255,.065);border:1px solid rgba(255,255,255,.13)}
+.omega-faq summary{cursor:pointer;color:#fff4bd;font-weight:1000}
+.omega-faq p{margin-top:12px;color:var(--muted);line-height:1.7}
+
+.omega-bento{
+  display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-auto-rows:minmax(150px,auto);gap:18px;
+}
+.omega-bento .box{padding:24px;border-radius:32px;position:relative;overflow:hidden;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13)}
+.omega-bento .box.large{grid-row:span 2}
+.omega-bento h3{color:#fff4bd;font-size:26px;margin-bottom:10px}
+.omega-bento .big-icon{font-size:82px;margin:16px 0;filter:drop-shadow(0 0 25px rgba(255,215,106,.25))}
+
+.omega-skeleton{
+  background:linear-gradient(90deg,rgba(255,255,255,.06),rgba(255,255,255,.13),rgba(255,255,255,.06));
+  background-size:200% 100%;animation:omegaSkeleton 1.2s infinite linear;border-radius:20px;
+}
+@keyframes omegaSkeleton{to{background-position:-200% 0}}
+.product.omega-featured{outline:1px solid rgba(255,215,106,.42);box-shadow:0 30px 100px rgba(255,150,35,.18)}
+.product.omega-featured .p-img{background:radial-gradient(circle at 50% 25%,rgba(255,215,106,.9),transparent 30%),radial-gradient(circle at 15% 80%,rgba(85,247,255,.3),transparent 28%),linear-gradient(135deg,rgba(255,150,38,.36),rgba(255,91,216,.20))}
+
+.omega-pay-strip{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:16px}
+.omega-pay{padding:14px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);text-align:center;font-weight:1000;color:var(--muted)}
+.omega-pay:hover{color:#fff;border-color:rgba(255,215,106,.35)}
+
+.omega-mode{
+  position:fixed;left:18px;bottom:18px;z-index:121;padding:10px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.14);
+  background:rgba(5,5,18,.72);backdrop-filter:blur(18px);color:#fff;font-weight:1000;cursor:pointer;
+}
+body.performance *{animation:none!important;transition:.12s!important}
+body.performance #vip-canvas,body.performance .beam,body.performance .vip-orb,body.performance .vip-loader{display:none!important}
+
+@media(max-width:1100px){
+  .omega-mega,.omega-bento{grid-template-columns:1fr}
+  .omega-bento .box.large{grid-row:auto}
+  .omega-pay-strip{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:760px){
+  .omega-dock{left:4%;right:4%;transform:none;justify-content:center}
+  .omega-mode{display:none}
+  .omega-deal{grid-template-columns:1fr}
+  .omega-faq{grid-template-columns:1fr}
+  .omega-countdown{justify-content:space-between}
+}
+
+
+/* ===== NEW DAWN HYPERMAX FINAL LAYER ===== */
+:root{
+  --hyper-primary:#ffd76a;
+  --hyper-secondary:#55f7ff;
+  --hyper-accent:#ff5bd8;
+}
+[data-accent="sunrise"]{--hyper-primary:#ffd76a;--hyper-secondary:#55f7ff;--hyper-accent:#ff5bd8}
+[data-accent="galaxy"]{--hyper-primary:#a877ff;--hyper-secondary:#55f7ff;--hyper-accent:#ff5bd8}
+[data-accent="emerald"]{--hyper-primary:#76ff9f;--hyper-secondary:#55f7ff;--hyper-accent:#ffd76a}
+[data-accent="inferno"]{--hyper-primary:#ff8428;--hyper-secondary:#ffd76a;--hyper-accent:#ff5b5b}
+
+.hyper-splash{
+  position:fixed;inset:0;z-index:10000;display:grid;place-items:center;background:#030312;
+  animation:hyperSplashOut 1s ease 2.25s forwards;
+}
+.hyper-splash:before{
+  content:"";position:absolute;inset:-30%;
+  background:
+    radial-gradient(circle at 50% 45%,rgba(255,215,106,.35),transparent 17%),
+    conic-gradient(from 220deg,transparent,rgba(255,215,106,.22),transparent,rgba(85,247,255,.18),transparent,rgba(255,91,216,.16),transparent);
+  filter:blur(42px);animation:spin 8s linear infinite;
+}
+.hyper-splash-core{
+  position:relative;width:min(620px,88vw);padding:34px;border-radius:42px;
+  background:linear-gradient(180deg,rgba(255,255,255,.11),rgba(255,255,255,.045));
+  border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(28px);box-shadow:0 40px 160px rgba(0,0,0,.58);
+  text-align:center;overflow:hidden;
+}
+.hyper-splash-core:after{
+  content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent,rgba(255,255,255,.24),transparent);
+  transform:translateX(-140%);animation:hyperShine 1.7s ease infinite;
+}
+.hyper-splash-logo{
+  width:132px;height:132px;border-radius:40px;margin:0 auto 18px;display:grid;place-items:center;font-size:62px;color:#1d0b02;
+  background:linear-gradient(135deg,#fff7bd,var(--hyper-primary) 42%,var(--hyper-secondary) 74%,var(--hyper-accent));
+  box-shadow:0 0 110px rgba(255,183,54,.62);animation:hyperLogo 1.2s ease-in-out infinite;
+}
+.hyper-splash h2{font-size:clamp(34px,6vw,62px);letter-spacing:-2px}
+.hyper-splash p{margin-top:10px}
+.hyper-loading-line{height:10px;border-radius:999px;background:rgba(255,255,255,.10);overflow:hidden;margin-top:22px}
+.hyper-loading-line span{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--hyper-primary),var(--hyper-secondary),var(--hyper-accent));animation:hyperLoad 2.1s ease forwards}
+@keyframes hyperLoad{from{transform:translateX(-100%)}to{transform:translateX(0)}}
+@keyframes hyperLogo{50%{transform:scale(1.08) rotate(6deg)}}
+@keyframes hyperShine{to{transform:translateX(140%)}}
+@keyframes hyperSplashOut{to{opacity:0;visibility:hidden;pointer-events:none}}
+
+.hyper-bg-rings{
+  pointer-events:none;position:fixed;inset:0;z-index:-3;opacity:.45;
+  background:
+    radial-gradient(circle at 50% 50%,transparent 0 18%,rgba(255,255,255,.045) 18.2% 18.6%,transparent 18.8%),
+    radial-gradient(circle at 50% 50%,transparent 0 31%,rgba(85,247,255,.035) 31.2% 31.6%,transparent 31.8%),
+    radial-gradient(circle at 50% 50%,transparent 0 45%,rgba(255,91,216,.032) 45.2% 45.5%,transparent 45.8%);
+  animation:hyperRings 14s linear infinite;
+}
+@keyframes hyperRings{to{transform:rotate(360deg)}}
+
+.hyper-accent-panel{
+  position:fixed;left:18px;top:50%;transform:translateY(-50%);z-index:122;
+  display:grid;gap:10px;padding:10px;border-radius:999px;background:rgba(5,5,18,.72);
+  border:1px solid rgba(255,255,255,.15);backdrop-filter:blur(20px);
+}
+.hyper-accent-panel button{
+  width:34px;height:34px;border-radius:999px;border:2px solid rgba(255,255,255,.24);cursor:pointer;transition:.2s;
+}
+.hyper-accent-panel button:hover{transform:scale(1.14)}
+.hyper-accent-panel .sunrise{background:linear-gradient(135deg,#ffd76a,#55f7ff,#ff5bd8)}
+.hyper-accent-panel .galaxy{background:linear-gradient(135deg,#a877ff,#55f7ff,#ff5bd8)}
+.hyper-accent-panel .emerald{background:linear-gradient(135deg,#76ff9f,#55f7ff,#ffd76a)}
+.hyper-accent-panel .inferno{background:linear-gradient(135deg,#ff8428,#ffd76a,#ff5b5b)}
+
+.hyper-livebar{
+  position:sticky;top:85px;z-index:29;margin:0 auto;width:min(1240px,92%);
+  transform:translateY(10px);border-radius:999px;padding:10px 14px;background:rgba(5,5,18,.70);
+  border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(20px);display:flex;justify-content:space-between;align-items:center;gap:14px;
+  box-shadow:0 18px 60px rgba(0,0,0,.22);
+}
+.hyper-livebar b{color:#fff4bd}
+.hyper-livebar span{color:var(--muted);font-weight:900;font-size:13px}
+.hyper-pulse-dot{width:10px;height:10px;border-radius:50%;background:#76ff9f;box-shadow:0 0 20px #76ff9f;display:inline-block;margin-right:8px}
+
+.hyper-hero-badges{
+  display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;
+}
+.hyper-mini-badge{
+  padding:9px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.075);
+  color:rgba(255,255,255,.82);font-weight:1000;font-size:13px;
+}
+.hyper-mini-badge strong{color:#fff4bd}
+
+.hyper-suite{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:16px;
+}
+.hyper-suite-card{
+  padding:22px;border-radius:30px;background:linear-gradient(180deg,rgba(255,255,255,.095),rgba(255,255,255,.045));
+  border:1px solid rgba(255,255,255,.14);position:relative;overflow:hidden;transition:.25s;
+}
+.hyper-suite-card:hover{transform:translateY(-7px);border-color:rgba(255,215,106,.35)}
+.hyper-suite-card:before{
+  content:"";position:absolute;right:-70px;top:-70px;width:170px;height:170px;border-radius:50%;background:rgba(255,215,106,.12);filter:blur(22px);
+}
+.hyper-suite-card .hi{font-size:42px;margin-bottom:12px}
+.hyper-suite-card h3{color:#fff4bd;margin-bottom:8px;font-size:22px}
+
+.hyper-quiz{
+  display:grid;grid-template-columns:.95fr 1.05fr;gap:18px;align-items:stretch;
+}
+.hyper-quiz-box,.hyper-result{
+  padding:28px;border-radius:34px;background:linear-gradient(180deg,rgba(255,255,255,.095),rgba(255,255,255,.045));
+  border:1px solid rgba(255,255,255,.14);box-shadow:var(--shadow);
+}
+.hyper-choices{display:grid;gap:10px;margin-top:16px}
+.hyper-choices button{
+  padding:14px;border-radius:18px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.065);color:#fff;
+  text-align:left;font-weight:1000;cursor:pointer;transition:.2s;
+}
+.hyper-choices button:hover,.hyper-choices button.active{background:linear-gradient(135deg,var(--hyper-primary),var(--hyper-secondary));color:#1d0b02}
+.hyper-result h3{font-size:32px;margin-bottom:10px;color:#fff4bd}
+.hyper-result .big{font-size:86px;margin:12px 0;filter:drop-shadow(0 0 32px rgba(255,215,106,.3))}
+
+.hyper-wishlist-heart{
+  position:absolute;right:15px;bottom:15px;width:40px;height:40px;border-radius:16px;display:grid;place-items:center;
+  background:rgba(255,255,255,.085);border:1px solid rgba(255,255,255,.13);cursor:pointer;z-index:4;transition:.2s;color:#fff;
+}
+.hyper-wishlist-heart:hover,.hyper-wishlist-heart.saved{background:linear-gradient(135deg,#ff5bd8,#ffd76a);color:#1d0b02;transform:scale(1.08)}
+.hyper-wishlist-panel{
+  position:fixed;left:50%;top:50%;transform:translate(-50%,-46%) scale(.96);width:min(620px,92%);max-height:84vh;overflow:auto;
+  z-index:210;padding:26px;border-radius:34px;background:rgba(8,10,24,.94);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(24px);
+  box-shadow:0 40px 150px rgba(0,0,0,.58);display:none;
+}
+.hyper-wishlist-panel.open{display:block;animation:omegaPop .25s ease forwards}
+.hyper-wish-item{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px;border-radius:18px;background:rgba(255,255,255,.07);margin-top:10px}
+
+.hyper-inspector{
+  position:fixed;left:22px;bottom:82px;z-index:121;width:min(330px,calc(100% - 44px));
+  border-radius:28px;overflow:hidden;background:rgba(5,5,18,.76);border:1px solid rgba(255,255,255,.15);backdrop-filter:blur(22px);
+  box-shadow:0 30px 100px rgba(0,0,0,.42);display:none;
+}
+.hyper-inspector.open{display:block}
+.hyper-inspector-head{padding:16px 18px;background:linear-gradient(90deg,rgba(255,215,106,.18),rgba(85,247,255,.10));display:flex;justify-content:space-between}
+.hyper-inspector-body{padding:16px;display:grid;gap:10px}
+.hyper-meter{height:10px;border-radius:999px;background:rgba(255,255,255,.1);overflow:hidden}
+.hyper-meter span{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--hyper-primary),var(--hyper-secondary),var(--hyper-accent))}
+
+.hyper-showcase{
+  display:grid;grid-template-columns:1fr 1fr;gap:18px;
+}
+.hyper-show{
+  min-height:360px;border-radius:38px;position:relative;overflow:hidden;padding:30px;display:flex;flex-direction:column;justify-content:flex-end;
+  background:
+    linear-gradient(to top,rgba(0,0,0,.72),rgba(0,0,0,.1)),
+    radial-gradient(circle at 50% 20%,rgba(255,215,106,.45),transparent 28%),
+    linear-gradient(135deg,rgba(85,247,255,.20),rgba(255,91,216,.12));
+  border:1px solid rgba(255,255,255,.15);box-shadow:var(--shadow);
+}
+.hyper-show h3{font-size:34px;color:#fff4bd;margin-bottom:8px}
+.hyper-show:nth-child(2){background:linear-gradient(to top,rgba(0,0,0,.72),rgba(0,0,0,.1)),radial-gradient(circle at 50% 20%,rgba(85,247,255,.38),transparent 28%),linear-gradient(135deg,rgba(255,215,106,.16),rgba(255,91,216,.18))}
+
+.hyper-footer-grid{
+  display:grid;grid-template-columns:1.2fr repeat(3,1fr);gap:18px;text-align:left;margin-bottom:26px;
+}
+.hyper-footer-grid h3,.hyper-footer-grid b{color:#fff4bd;margin-bottom:10px;display:block}
+.hyper-footer-grid a{display:block;color:var(--muted);text-decoration:none;margin:8px 0}
+.hyper-footer-grid a:hover{color:#fff}
+
+.product .p-body{padding-bottom:68px}
+.product .product-actions{position:relative;z-index:6}
+@media(max-width:1100px){
+  .hyper-suite,.hyper-footer-grid{grid-template-columns:repeat(2,1fr)}
+  .hyper-quiz,.hyper-showcase{grid-template-columns:1fr}
+}
+@media(max-width:760px){
+  .hyper-accent-panel{display:none}
+  .hyper-livebar{display:none}
+  .hyper-suite,.hyper-footer-grid{grid-template-columns:1fr}
+  .hyper-inspector{display:none!important}
+}
+
+</style>
+
+<style id="remove-entry-loaders">
+.hyper-splash,
+.vip-loader{
+  display:none!important;
+  opacity:0!important;
+  visibility:hidden!important;
+  pointer-events:none!important;
+}
+</style>
+
+
+<style id="remove-top-announcement">
+.omega-announcement,
+.omega-marquee{
+  display:none!important;
+  height:0!important;
+  min-height:0!important;
+  padding:0!important;
+  margin:0!important;
+  overflow:hidden!important;
+}
+</style>
+
+
+<style id="remove-cinematic-showcase">
+section:has(h1),
+section:has(h2){
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded",()=>{
+  [...document.querySelectorAll("h1,h2,h3")].forEach(el=>{
+    const t=(el.innerText||"").trim();
+    if(t.includes("Cinematic Store Showcase")){
+      const sec=el.closest("section")||el.parentElement;
+      if(sec) sec.remove();
+    }
+  });
+});
+</script>
+
+
+
+
+
+
+
+
+<style id="newdawn-premium-music-style">
+.nd-music-player{
+  position:fixed;
+  right:18px;
+  bottom:84px;
+  z-index:999999;
+  width:min(360px,calc(100vw - 36px));
+  padding:14px;
+  border-radius:24px;
+  background:rgba(8,10,23,.86);
+  border:1px solid rgba(255,255,255,.16);
+  backdrop-filter:blur(22px);
+  box-shadow:0 26px 90px rgba(0,0,0,.45),0 0 55px rgba(255,150,35,.16);
+  color:#fff;
+  display:grid;
+  gap:12px;
+}
+.nd-music-main{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.nd-cover{
+  width:54px;
+  height:54px;
+  border-radius:18px;
+  display:grid;
+  place-items:center;
+  background:linear-gradient(135deg,#ffd76a,#ff7a18,#55f7ff);
+  font-size:25px;
+  box-shadow:0 0 35px rgba(255,169,40,.42);
+}
+.nd-track{
+  min-width:0;
+  flex:1;
+}
+.nd-title{
+  font-weight:1000;
+  font-size:14px;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+.nd-sub{
+  margin-top:3px;
+  font-size:12px;
+  color:rgba(255,255,255,.62);
+}
+.nd-play{
+  width:48px;
+  height:48px;
+  border:0;
+  border-radius:17px;
+  cursor:pointer;
+  display:grid;
+  place-items:center;
+  color:#211004;
+  background:linear-gradient(135deg,#fff0aa,#ffb332,#ff7424);
+  font-size:21px;
+  font-weight:1000;
+  box-shadow:0 12px 38px rgba(255,132,23,.32);
+}
+.nd-volume-row{
+  display:grid;
+  grid-template-columns:auto 1fr auto;
+  align-items:center;
+  gap:10px;
+  font-size:12px;
+  color:rgba(255,255,255,.7);
+}
+.nd-volume{
+  width:100%;
+  accent-color:#ffb332;
+}
+.nd-warning{
+  display:none;
+  padding:10px 12px;
+  border-radius:16px;
+  background:rgba(255,91,91,.12);
+  border:1px solid rgba(255,91,91,.22);
+  color:rgba(255,255,255,.82);
+  line-height:1.45;
+  font-size:12px;
+}
+.nd-music-player.error .nd-warning{
+  display:block;
+}
+.nd-mini{
+  display:none;
+}
+@media(max-width:760px){
+  .nd-music-player{
+    width:auto;
+    left:14px;
+    right:14px;
+    bottom:14px;
+  }
+}
+</style>
+
+
+
+
+
+
+
+
+<style id="newdawn-accordion-upgrade">
+.accordion-section{
+  margin-bottom:18px!important;
+}
+.accordion-header{
+  cursor:pointer!important;
+  user-select:none;
+  position:relative;
+  transition:.25s;
+}
+.accordion-header::after{
+  content:"+";
+  position:absolute;
+  right:18px;
+  top:50%;
+  transform:translateY(-50%);
+  font-size:26px;
+  font-weight:1000;
+  color:#ffd76a;
+}
+.accordion-header.open::after{
+  content:"−";
+}
+.accordion-content{
+  overflow:hidden;
+  max-height:0;
+  opacity:0;
+  transition:max-height .35s ease,opacity .22s ease,padding .25s ease;
+}
+.accordion-content.open{
+  opacity:1;
+  max-height:5000px;
+}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style id="dock-music-perfect-style">
+/* Hide the old floating music player UI but keep its audio element working */
+.nd-music-player{
+  position:absolute!important;
+  width:0!important;
+  height:0!important;
+  min-width:0!important;
+  max-width:0!important;
+  padding:0!important;
+  margin:0!important;
+  opacity:0!important;
+  visibility:hidden!important;
+  pointer-events:none!important;
+  overflow:hidden!important;
+}
+
+/* New button injected directly inside the bottom dock */
+.omega-dock .nd-dock-music{
+  width:46px!important;
+  height:46px!important;
+  border-radius:17px!important;
+  border:1px solid rgba(255,255,255,.12)!important;
+  background:rgba(255,255,255,.075)!important;
+  color:#fff!important;
+  font-size:19px!important;
+  display:grid!important;
+  place-items:center!important;
+  cursor:pointer!important;
+  transition:.2s!important;
+  box-shadow:none!important;
+  padding:0!important;
+}
+
+.omega-dock .nd-dock-music:hover{
+  transform:translateY(-5px)!important;
+  background:linear-gradient(135deg,#fff7bd,#ffb32f 36%,#55f7ff 68%,#ff5bd8 100%)!important;
+  color:#1d0b02!important;
+}
+
+.omega-dock .nd-dock-music.playing{
+  background:linear-gradient(135deg,#ffd76a,#ff7424)!important;
+  color:#211004!important;
+  box-shadow:0 0 24px rgba(255,160,35,.35)!important;
+}
+</style>
+
+
+
+
+
+
+
+
+<style id="nd-normal-cart-style">
+/* ===== NORMAL SHOP CART ===== */
+#ndNormalCartOverlay{
+  position:fixed;
+  inset:0;
+  z-index:999990;
+  background:rgba(0,0,0,.55);
+  opacity:0;
+  visibility:hidden;
+  pointer-events:none;
+  transition:.2s;
+}
+#ndNormalCartOverlay.open{
+  opacity:1;
+  visibility:visible;
+  pointer-events:auto;
+}
+#ndNormalCart{
+  position:fixed;
+  right:0;
+  top:0;
+  height:100%;
+  width:min(400px,94vw);
+  z-index:999991;
+  background:#090b18;
+  color:#fff;
+  transform:translateX(105%);
+  transition:.25s;
+  border-left:1px solid rgba(255,255,255,.12);
+  box-shadow:-24px 0 80px rgba(0,0,0,.45);
+  display:flex;
+  flex-direction:column;
+}
+#ndNormalCart.open{transform:translateX(0)}
+.nd-normal-cart-head{
+  padding:20px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  border-bottom:1px solid rgba(255,255,255,.1);
+}
+.nd-normal-cart-head h2{font-size:22px;margin:0}
+.nd-normal-cart-close{
+  width:38px;
+  height:38px;
+  border-radius:12px;
+  border:1px solid rgba(255,255,255,.14);
+  background:rgba(255,255,255,.08);
+  color:#fff;
+  cursor:pointer;
+  font-size:22px;
+  font-weight:900;
+}
+.nd-normal-cart-list{
+  flex:1;
+  overflow:auto;
+  padding:16px;
+  display:grid;
+  gap:12px;
+  align-content:start;
+}
+.nd-normal-empty{
+  color:rgba(255,255,255,.72);
+  padding:18px;
+  border-radius:18px;
+  background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.1);
+  line-height:1.5;
+}
+.nd-normal-cart-item{
+  display:grid;
+  grid-template-columns:50px 1fr;
+  gap:12px;
+  padding:12px;
+  border-radius:18px;
+  background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.1);
+}
+.nd-normal-icon{
+  width:50px;
+  height:50px;
+  border-radius:15px;
+  background:linear-gradient(135deg,#ffcf59,#ff7424);
+  display:grid;
+  place-items:center;
+  color:#211004;
+  font-size:24px;
+}
+.nd-normal-name{
+  font-weight:1000;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+.nd-normal-price{
+  color:#ffd36b;
+  font-weight:900;
+  margin-top:4px;
+}
+.nd-normal-item-bottom{
+  margin-top:9px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px;
+}
+.nd-normal-qty{
+  display:flex;
+  align-items:center;
+  gap:7px;
+}
+.nd-normal-qty button,
+.nd-normal-remove{
+  min-width:28px;
+  height:28px;
+  border-radius:9px;
+  border:1px solid rgba(255,255,255,.14);
+  background:rgba(255,255,255,.08);
+  color:#fff;
+  font-weight:1000;
+  cursor:pointer;
+}
+.nd-normal-remove{
+  padding:0 9px;
+  color:#ff8a8a;
+}
+.nd-normal-cart-bottom{
+  padding:16px;
+  display:grid;
+  gap:10px;
+  border-top:1px solid rgba(255,255,255,.1);
+  background:rgba(255,255,255,.035);
+}
+.nd-normal-total{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  font-size:18px;
+  font-weight:1000;
+}
+.nd-normal-checkout{
+  border:0;
+  border-radius:999px;
+  padding:13px 16px;
+  background:linear-gradient(135deg,#fff0b0,#ffb332,#ff7424);
+  color:#211004;
+  font-weight:1000;
+  cursor:pointer;
+}
+.nd-normal-clear{
+  border:1px solid rgba(255,255,255,.14);
+  border-radius:999px;
+  padding:11px 14px;
+  background:rgba(255,255,255,.07);
+  color:#fff;
+  font-weight:900;
+  cursor:pointer;
+}
+.nd-toast{
+  position:fixed;
+  left:50%;
+  bottom:24px;
+  transform:translateX(-50%) translateY(110px);
+  z-index:999999;
+  background:#fff;
+  color:#211004;
+  padding:12px 18px;
+  border-radius:999px;
+  font-weight:1000;
+  box-shadow:0 18px 45px rgba(0,0,0,.35);
+  transition:.22s;
+}
+.nd-toast.show{transform:translateX(-50%) translateY(0)}
+body.nd-cart-open{overflow:hidden!important}
+</style>
+
+
+<style id="nd-real-shop-pro-style">
+.nd-auth-fab{position:fixed;right:18px;top:92px;z-index:999982;border:1px solid rgba(255,255,255,.15);background:rgba(8,10,23,.78);color:#fff;backdrop-filter:blur(18px);border-radius:999px;padding:11px 15px;font-weight:1000;cursor:pointer;box-shadow:0 16px 52px rgba(0,0,0,.30)}
+.nd-auth-fab:hover{border-color:rgba(255,215,106,.38);color:#ffd76a}.nd-pro-modal{position:fixed;inset:0;z-index:999993;display:none;place-items:center;background:rgba(0,0,0,.64);padding:18px}.nd-pro-modal.open{display:grid}.nd-pro-box{width:min(560px,94vw);max-height:90vh;overflow:auto;border-radius:30px;border:1px solid rgba(255,255,255,.15);background:#090b18;color:#fff;box-shadow:0 34px 130px rgba(0,0,0,.62)}
+.nd-pro-head{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 20px;border-bottom:1px solid rgba(255,255,255,.10);background:linear-gradient(90deg,rgba(255,215,106,.18),rgba(85,247,255,.10),rgba(255,91,216,.10))}.nd-pro-head h2{font-size:23px;margin:0}.nd-pro-x{width:40px;height:40px;border-radius:14px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.08);color:#fff;font-size:22px;font-weight:1000;cursor:pointer}.nd-pro-body{padding:18px;display:grid;gap:12px}.nd-pro-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}.nd-pro-tabs button{border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.065);color:#fff;border-radius:16px;padding:12px;font-weight:1000;cursor:pointer}.nd-pro-tabs button.active{background:linear-gradient(135deg,#fff0b0,#ffb332,#55f7ff,#ff5bd8);color:#201004}.nd-pro-form{display:grid;gap:10px}.nd-pro-form input{border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.075);color:#fff;border-radius:16px;padding:13px 14px;outline:none;font-weight:850}.nd-pro-primary{border:0;border-radius:999px;padding:13px 16px;background:linear-gradient(135deg,#fff0b0,#ffb332,#55f7ff,#ff5bd8);color:#201004;font-weight:1000;cursor:pointer}.nd-pro-secondary{border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:12px 15px;background:rgba(255,255,255,.07);color:#fff;font-weight:1000;cursor:pointer;text-decoration:none;text-align:center}.nd-pro-note{font-size:12px;line-height:1.55;color:rgba(255,255,255,.64)}.nd-pro-profile{padding:13px;border-radius:20px;border:1px solid rgba(255,255,255,.11);background:rgba(255,255,255,.055);display:grid;gap:8px}.nd-pro-profile div{display:flex;justify-content:space-between;gap:12px;color:rgba(255,255,255,.72)}.nd-pro-profile b{color:#fff4bd}.nd-order-list{display:grid;gap:10px}.nd-order-card{padding:13px;border-radius:18px;border:1px solid rgba(255,255,255,.11);background:rgba(255,255,255,.055);display:grid;gap:6px}.nd-order-card b{color:#fff4bd}.nd-order-card small{color:rgba(255,255,255,.62)}.nd-status{display:inline-flex;width:max-content;padding:5px 9px;border-radius:999px;background:rgba(255,215,106,.12);border:1px solid rgba(255,215,106,.22);color:#ffe4a0;font-weight:1000;font-size:12px}.nd-pay-confirm{padding:14px;border-radius:20px;border:1px solid rgba(255,215,106,.20);background:rgba(255,215,106,.09);display:grid;gap:8px}.nd-pay-confirm strong{color:#fff4bd}.nd-toast-pro{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(110px);z-index:1000000;background:#fff;color:#211004;padding:12px 18px;border-radius:999px;font-weight:1000;box-shadow:0 18px 45px rgba(0,0,0,.35);transition:.22s}.nd-toast-pro.show{transform:translateX(-50%) translateY(0)}@media(max-width:760px){.nd-auth-fab{top:auto;right:14px;bottom:78px}}
+</style>
+
+</head>
+<body data-theme="dark" data-accent="sunrise">
+  <div class="hyper-bg-rings"></div>
+  <div class="hyper-accent-panel">
+    <button class="sunrise" title="Sunrise" onclick="setAccent('sunrise')"></button>
+    <button class="galaxy" title="Galaxy" onclick="setAccent('galaxy')"></button>
+    <button class="emerald" title="Emerald" onclick="setAccent('emerald')"></button>
+    <button class="inferno" title="Inferno" onclick="setAccent('inferno')"></button>
+  </div>
+  <div class="hyper-inspector" id="hyperInspector">
+    <div class="hyper-inspector-head"><b>📊 Store Power</b><button class="x" onclick="toggleInspector()">×</button></div>
+    <div class="hyper-inspector-body">
+      <small class="muted">Visual Level</small><div class="hyper-meter"><span style="width:98%"></span></div>
+      <small class="muted">Convenience</small><div class="hyper-meter"><span style="width:96%"></span></div>
+      <small class="muted">Premium Feel</small><div class="hyper-meter"><span style="width:99%"></span></div>
+    </div>
+  </div>
+  <div class="hyper-wishlist-panel" id="hyperPanel">
+    <div class="cart-head"><h2>💖 </h2><button class="x" onclick="toggle()">×</button></div>
+    <div id="hyperItems"></div>
+  </div>
+
+
+  <div class="omega-cursor" id="omegaCursor"></div>
+  <div class="omega-spotlight" id="omegaSpotlight"></div>
+  <button class="omega-mode" onclick="togglePerformance()">⚙ Performance</button>
+  <div class="omega-dock">
+    <button title="Quick Search" onclick="toggleCommandbar()">⌘</button>
+    <button title="AI Assistant" onclick="toggleOmegaAI()">🤖</button>
+    <button title="Cart" onclick="openCart()">🛒</button>
+    <button title="Copy IP" onclick="copyText('vuaminecraft.online')">⛏</button>
+    <a href="#store" title="Store">★</a>
+  </div>
+  <div class="omega-ai" id="omegaAI">
+    <div class="omega-ai-head"><b>🤖 New Dawn Assistant</b><button class="x" onclick="toggleOmegaAI()">×</button></div>
+    <div class="omega-ai-body" id="omegaAIBody">
+      <div class="omega-msg bot">Chào ông 👋 Tôi là trợ lý Master của New Dawn. Ông cứ hỏi tự nhiên, tôi sẽ phân tích như staff có kinh nghiệm: mua gì đáng tiền, chơi survival sao cho hiệu quả, lỗi store xử lý thế nào và nên tối ưu server ra sao.</div>
+      <div class="omega-msg bot">Tôi có thể tư vấn theo ngân sách, kiểu chơi, mục tiêu cày, độ đẹp, độ hiếm và mức an toàn khi mua.</div>
+    </div>
+    <div class="omega-ai-input"><input id="omegaAIInput" placeholder="Hỏi tự nhiên: tôi nên mua gì, cách cày coin, lỗi chưa nhận rank, setup store sao cho uy tín..."><button class="btn small" onclick="omegaAsk()">Gửi</button></div>
+  </div>
+  <div class="vip-progress" id="vipProgress"></div>
+  <canvas id="vip-canvas"></canvas>
+  <div class="vip-noise"></div>
+  <div class="vip-orb o1"></div><div class="vip-orb o2"></div><div class="vip-orb o3"></div>
+  <div class="vip-commandbar" id="vipCommandbar">
+    <input id="vipCommandInput" placeholder="Tìm nhanh: rank, key, coin, cosmetic... hoặc gõ copy / cart / login">
+    <p>Tip: nhấn Ctrl + K để mở tìm kiếm nhanh.</p>
+  </div>
+  <div class="vip-floating">
+    <button title="Tìm nhanh" onclick="toggleCommandbar()">⌘</button>
+    <button title="Copy IP" onclick="copyText('vuaminecraft.online')">⛏</button>
+    <button title="Giỏ hàng" onclick="openCart()">🛒</button>
+    <button title="Lên đầu trang" onclick="scrollTo({top:0,behavior:'smooth'})">↑</button>
+  </div>
+
+  <div class="beam"></div><div class="sun"></div><div id="particles"></div>
+
+  <div class="topbar"><div class="topbar-inner"><div>🌅 <b>vuaminecraft.online</b> <button class="pill" onclick="copyText('vuaminecraft.online')">Click to Copy</button></div><div class="top-actions"><a class="pill" href="#">Join Discord</a><button class="pill" onclick="openLogin()">Login</button><button class="pill" onclick="toggleTheme()"><span class="theme-text">Theme</span> ☀️</button></div></div></div>
+  <header><div class="nav"><div class="logo"><div class="logo-badge">☀</div><span>NEW DAWN STORE</span></div><nav class="menu" id="menu"><a class="active" href="#home">Home</a><a href="#store">Store</a><a href="#exclusive">Exclusive</a><a href="#roadmap">Roadmap</a><a href="#support">Support</a></nav><div class="nav-actions"><button class="btn ghost hamb" onclick="toggleMenu()">☰</button><button class="btn ghost cart-btn" onclick="openCart()">🛒 Cart <span class="cart-count" id="cart-count">0</span></button><button class="btn" onclick="copyText('vuaminecraft.online')">Copy IP</button></div></div></header>
+
+  
+
+  <main id="home" class="wrap hero reveal-on-scroll"><div class="hero-card hero-main"><div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1607513746994-51f730a44832?auto=format&fit=crop&w=1600&q=90')"></div><div class="slide" style="background-image:url('https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1600&q=90')"></div><div class="slide" style="background-image:url('https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=1600&q=90')"></div><div><div class="kicker">Official Store • New Dawn Network</div></div><div><h1>WELCOME TO <span>NEW DAWN</span> STORE</h1><p>Store độc quyền cho cộng đồng New Dawn: rank, key, coin, cosmetic và gói season được thiết kế đẹp, rõ ràng, cao cấp hơn kiểu store Minecraft thường gặp.</p><div class="dots"><button class="slider-dot active" onclick="setSlide(0)"></button><button class="slider-dot" onclick="setSlide(1)"></button><button class="slider-dot" onclick="setSlide(2)"></button></div></div><div class="hero-bottom"><div class="ipbox"><span class="ip">vuaminecraft.online</span><button class="btn" onclick="copyText('vuaminecraft.online')">📋 Copy IP</button></div><a class="btn ghost" href="#store">Browse Store</a></div>
+<div class="hyper-hero-badges">
+  <span class="hyper-mini-badge"><strong>AI</strong> Assistant</span>
+  <span class="hyper-mini-badge"><strong>MAX</strong> Effects</span>
+  <span class="hyper-mini-badge"><strong>Smart</strong> Cart</span>
+  <span class="hyper-mini-badge"><strong>VIP</strong> </span>
+</div>
+</div><aside class="side"><div class="hero-card status"><div class="status-head"><span class="online"><span class="dot"></span>Server Online</span><span class="server-name">New Dawn</span></div><div class="player"><span id="online-count">472</span> / 1000</div><div class="bar"><span id="online-bar"></span></div><p class="muted" style="margin-top:14px">Status demo. Có thể gắn API realtime sau.</p></div><div class="hero-card login-card"><h2>Account Login</h2><p>Đăng nhập để mua rank, kiểm tra giftcard, lịch sử thanh toán và nhận ưu đãi riêng.</p><button class="btn" onclick="openLogin()">Login with Minecraft</button></div><div class="mini-grid"><div class="hero-card mini"><strong>7%</strong><small>Payment Goal</small></div><div class="hero-card mini"><strong>48h</strong><small>Support Reply</small></div></div></aside></main>
+
+  <div class="wrap vip-ribbon reveal-on-scroll">
+    <div><b>🔥 Hot Deal hôm nay:</b> <small>Combo Dawn King + Dragon Keys + Sunrise Particle đang nổi bật.</small></div>
+    <button class="btn small" onclick="addToCartByName('Dawn King Bundle')">Thêm combo VIP</button>
+  </div>
+  <div class="wrap vip-trust-grid reveal-on-scroll">
+    <div class="vip-trust"><b>⚡ Nhận nhanh</b><small>Thiết kế sẵn để nối tự động sau.</small></div>
+    <div class="vip-trust"><b>🛡️ An toàn</b><small>Checkout demo, chưa thu tiền thật.</small></div>
+    <div class="vip-trust"><b>🎁 Ưu đãi</b><small>Giftcard, bundles, top customer.</small></div>
+    <div class="vip-trust"><b>🌈 VIP UI</b><small>Neon, glass, animation độc quyền.</small></div>
+  </div>
+
+  
+  
+  <section class="wrap reveal-on-scroll" id="hyper-quiz">
+    <div class="section-title"><div><h2>Smart Package Finder</h2><p>Quiz gợi ý gói mua theo kiểu người chơi, giúp store thông minh và dễ dùng hơn.</p></div></div>
+    <div class="hyper-quiz">
+      <div class="hyper-quiz-box">
+        <h3>Bạn muốn gì nhất?</h3>
+        <p class="muted">Chọn một mục để web tự gợi ý gói phù hợp.</p>
+        <div class="hyper-choices">
+          <button onclick="hyperRecommend('newbie',this)">Tôi là người mới, cần khởi đầu dễ hơn</button>
+          <button onclick="hyperRecommend('rank',this)">Tôi muốn nổi bật và chơi lâu dài</button>
+          <button onclick="hyperRecommend('crate',this)">Tôi thích mở crate, săn đồ hiếm</button>
+          <button onclick="hyperRecommend('exclusive',this)">Tôi muốn gói độc quyền nhất server</button>
+        </div>
+      </div>
+      <div class="hyper-result" id="hyperResult">
+        <div class="big">☀</div>
+        <h3>Dawn King Bundle</h3>
+        <p class="muted">Gói tổng hợp mạnh nhất cho người muốn nổi bật, có rank, key và cosmetic.</p>
+        <button class="btn" onclick="addToCartByName('Dawn King Bundle')">Thêm gói được gợi ý</button>
+      </div>
+    </div>
+  </section>
+  <section class="wrap reveal-on-scroll" id="hyper-showcase">
+    <div class="section-title"><div><h2>Cinematic Store Showcase</h2><p>Hai khối trình diễn giúp web có cảm giác như trang giới thiệu chính thức của network lớn.</p></div></div>
+    <div class="hyper-showcase">
+      <div class="hyper-show"><h3>🌅 Golden Sunrise Season</h3><p>Bundle, key, cosmetic và roadmap được đóng gói theo mùa.</p></div>
+      <div class="hyper-show"><h3>🌌 Founder Legacy</h3><p>Badge giới hạn cho người đồng hành từ những ngày đầu.</p></div>
+    </div>
+  </section>
+
+  <section id="store" class="wrap reveal-on-scroll"><div class="section-title"><div><h2>Featured Packages</h2><p>Filter, search, xem chi tiết và thêm giỏ hàng như store thật.</p></div><a class="btn ghost" href="#exclusive">View Exclusive</a></div><input class="search" id="search" placeholder="Tìm rank, key, coin, cosmetic..." oninput="applyFilters()"><div class="filters"><button class="filter active" data-filter="all" onclick="setFilter('all')">All</button><button class="filter" data-filter="rank" onclick="setFilter('rank')">Ranks</button><button class="filter" data-filter="key" onclick="setFilter('key')">Keys</button><button class="filter" data-filter="coin" onclick="setFilter('coin')">Coins</button><button class="filter" data-filter="cosmetic" onclick="setFilter('cosmetic')">Cosmetics</button></div><div class="store-layout"><aside class="panel"><h3>Categories</h3><a class="cat active" onclick="setFilter('all')">🏠 All <span>›</span></a><a class="cat" onclick="setFilter('rank')">👑 Ranks <span>›</span></a><a class="cat" onclick="setFilter('key')">🔑 Keys <span>›</span></a><a class="cat" onclick="setFilter('coin')">💰 Coins <span>›</span></a><a class="cat" onclick="setFilter('cosmetic')">✨ Cosmetics <span>›</span></a></aside><div class="products" id="products"></div><aside class="sidebar"><div class="panel goal"><h3>Payment Goal</h3><p class="muted">Mục tiêu tháng này giúp duy trì host và nâng cấp server.</p><div class="goal-percent"><span>7% completed</span><span>700K / 10M</span></div><div class="bar"><span style="width:7%"></span></div></div><div class="panel customer"><h3>Top Customer</h3><div class="avatar-row"><div class="avatar">HT</div><div><b>HungThinh</b><p class="muted">Ủng hộ nhiều nhất tháng này.</p></div></div></div><div class="panel payments"><h3>Recent Payments</h3><div class="pay"><div class="avatar">V</div><div><b>votutoite_5949</b><small>King Rank • 199K</small></div></div><div class="pay"><div class="avatar">G</div><div><b>Grey</b><small>Golden Keys • 49K</small></div></div><div class="pay"><div class="avatar">Z</div><div><b>zizi_ctee</b><small>Coin Pack • 39K</small></div></div></div><div class="panel gift"><h3>Giftcard Balance</h3><input placeholder="Nhập giftcard code"><button class="btn buy" onclick="toast('Giftcard demo thôi ông nhé!')">Check</button></div></aside></div></section>
+  
+  <section id="utilities" class="wrap reveal-on-scroll">
+    <div class="section-title"><div><h2>Smart Store Utilities</h2><p>Tiện ích nhanh giúp store nhìn như website lớn và người chơi thao tác dễ hơn.</p></div></div>
+    <div class="vip-tools">
+      <div class="vip-tool" onclick="toggleCommandbar()"><b>⌘ Quick Search</b><small>Ctrl + K tìm rank/key/coin cực nhanh.</small></div>
+      <div class="vip-tool" onclick="openCart()"><b>🛒 Cart Center</b><small>Xem giỏ hàng, tổng tiền, xóa gói.</small></div>
+      <div class="vip-tool" onclick="openLogin()"><b>👤 Account</b><small>Form login Minecraft demo.</small></div>
+      <div class="vip-tool" onclick="copyText('vuaminecraft.online')"><b>⛏ Copy IP</b><small>Copy IP server trong 1 click.</small></div>
+    </div>
+  </section>
+
+  <section id="exclusive" class="wrap reveal-on-scroll"><div class="section-title"><div><h2>New Dawn Exclusive</h2><p>Những gói chỉ có ở New Dawn, tạo cảm giác riêng và không đụng hàng.</p></div></div><div class="exclusive"><div class="rank-card king"><h3>☀ Dawn King Bundle</h3><div class="price">399K</div><ul><li>King Rank vĩnh viễn</li><li>Sunrise particle độc quyền</li><li>Golden name color</li><li>10 Golden Keys + 5 Dragon Keys</li><li>Tag [DAWN KING]</li></ul><button class="btn" onclick="addToCartByName('Dawn King Bundle')">Buy Exclusive</button></div><div class="rank-card"><h3>🌌 Founder Pack</h3><div class="price">499K</div><ul><li>Founder badge giới hạn</li><li>Cosmetic season đầu tiên</li><li>Priority join khi server đông</li><li>Hiệu ứng vào server riêng</li><li>Gói quà khai mở season</li></ul><button class="btn ghost" onclick="addToCartByName('Founder Pack')">Add to Cart</button></div></div></section>
+  
+  <section class="wrap reveal-on-scroll" id="omega-benefits">
+    <div class="section-title"><div><h2>Premium Experience System</h2><p>Những khối tiện ích làm store giống hệ sinh thái server lớn hơn.</p></div></div>
+    <div class="omega-bento">
+      <div class="box large glass"><h3>🌅 New Dawn Identity</h3><p>Store có màu sắc, hiệu ứng, bundle và guide riêng để không giống template Minecraft thường.</p><div class="big-icon">☀</div><button class="btn" onclick="copyText('vuaminecraft.online')">Copy IP</button></div>
+      <div class="box glass"><h3>📦 Package Preview</h3><p>Xem chi tiết, tính năng từng gói, thêm giỏ hàng.</p></div>
+      <div class="box glass"><h3>🤖 Smart Help</h3><p>Assistant demo trả lời nhanh về rank, key, coin.</p></div>
+      <div class="box glass"><h3>⚡ Quick Search</h3><p>Ctrl + K tìm cực nhanh như app hiện đại.</p></div>
+      <div class="box glass"><h3>🛡 Trust Center</h3><p>FAQ, support, trạng thái, payment goal.</p></div>
+    </div>
+  </section>
+  <section class="wrap reveal-on-scroll" id="compare">
+    <div class="section-title"><div><h2>Compare Packages</h2><p>Bảng so sánh giúp người chơi chọn gói nhanh hơn.</p></div></div>
+    <div class="omega-compare">
+      <table>
+        <tr><th>Tính năng</th><th>Coin Pack</th><th>King Rank</th><th>Dawn King</th><th>Founder</th></tr>
+        <tr><td>Nhận coin/item</td><td class="omega-check">✓</td><td class="omega-check">✓</td><td class="omega-check">✓</td><td class="omega-check">✓</td></tr>
+        <tr><td>Prefix đẹp</td><td class="omega-no">—</td><td class="omega-check">✓</td><td class="omega-check">✓</td><td class="omega-check">✓</td></tr>
+        <tr><td>Cosmetic độc quyền</td><td class="omega-no">—</td><td class="omega-check">✓</td><td class="omega-check">✓</td><td class="omega-check">✓</td></tr>
+        <tr><td>Priority join</td><td class="omega-no">—</td><td class="omega-no">—</td><td class="omega-check">✓</td><td class="omega-check">✓</td></tr>
+        <tr><td>Badge giới hạn</td><td class="omega-no">—</td><td class="omega-no">—</td><td class="omega-no">—</td><td class="omega-check">✓</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section id="roadmap" class="wrap reveal-on-scroll"><div class="section-title"><div><h2>Season Roadmap</h2><p>Nhìn vào là ra chất máy chủ lớn: có mùa, có lộ trình, có cập nhật.</p></div></div><div class="timeline"><div class="panel time-card"><b>Week 1</b><h3>Golden Sunrise</h3><p class="muted">Mở season, crate đầu mùa, event vote và boss spawn.</p></div><div class="panel time-card"><b>Week 2</b><h3>Dungeon Update</h3><p class="muted">Thêm dungeon, boss, cosmetic và key giới hạn.</p></div><div class="panel time-card"><b>Week 3</b><h3>PvP Tournament</h3><p class="muted">Giải đấu PvP, leaderboard và phần thưởng top.</p></div></div></section>
+  
+  <section class="wrap reveal-on-scroll" id="faq">
+    <div class="section-title"><div><h2>Store FAQ</h2><p>Câu hỏi thường gặp giúp giảm ticket và làm website đáng tin hơn.</p></div></div>
+    <div class="omega-faq">
+      <details open><summary>Mua xong bao lâu nhận?</summary><p>Bản hiện tại là demo. Khi nối Tebex/CraftingStore/payOS, hệ thống có thể trao rank/item tự động.</p></details>
+      <details><summary>Nếu nhập sai tên Minecraft?</summary><p>Người chơi cần mở ticket Discord và gửi bằng chứng thanh toán để staff hỗ trợ.</p></details>
+      <details><summary>Store này có thu tiền thật chưa?</summary><p>Chưa. Đây là giao diện frontend. Muốn thu tiền thật cần backend/cổng thanh toán hoặc nền tảng store.</p></details>
+      <details><summary>Có thể thêm QR nạp tự động không?</summary><p>Có thể. Hướng tốt là backend NodeJS + payOS webhook + RCON/console command.</p></details>
+    </div>
+  </section>
+
+  <div id="support" class="wrap notice reveal-on-scroll"><b>Lưu ý:</b> Đây là giao diện store demo cho New Dawn. Muốn thanh toán thật và tự trao rank/item trong game thì đợi gắn với Tebex hoặc CraftingStore. Sau khi mua, vật phẩm có thể mất 1-20 phút để nhận trong game. Nếu chưa nhận, hãy mở ticket Discord và gửi bằng chứng thanh toán.</div>
+  <div class="wrap hyper-footer-grid reveal-on-scroll">
+    <div><h3>☀ New Dawn Store</h3><p class="muted">Store concept cinematic cho Minecraft server, tối ưu để sau này nối backend, payOS, Tebex hoặc CraftingStore.</p></div>
+    <div><b>Store</b><a href="#store">Packages</a><a href="#compare">Compare</a><a href="#faq">FAQ</a></div>
+    <div><b>Utilities</b><a href="#hyper-quiz">Package Finder</a><a onclick="toggle()"></a><a onclick="toggleCommandbar()">Quick Search</a></div>
+    <div><b>Server</b><a onclick="copyText('vuaminecraft.online')">Copy IP</a><a href="#roadmap">Roadmap</a><a href="#support">Support</a></div>
+  </div>
+
+<footer>New Dawn © 2026. Independent Minecraft server store concept. Not affiliated with Mojang or Microsoft.</footer>
+  <div class="drawer" id="cartDrawer"><div class="cart-panel"><div class="cart-head"><h2>🛒 Cart</h2><button class="x" onclick="closeCart()">×</button></div><div class="cart-items" id="cartItems"></div><div class="cart-total"><p class="muted">Tổng thanh toán</p><h2 id="cartTotal">0K</h2></div><button class="btn" onclick="checkoutDemo()">Checkout Demo</button><button class="btn ghost" onclick="clearCart()">Clear Cart</button></div></div>
+  <div class="modal" id="productModal"><div class="modal-box"><div class="modal-head"><h2 id="modalTitle">Product</h2><button class="x" onclick="closeProduct()">×</button></div><div class="modal-content"><div class="modal-icon" id="modalIcon">👑</div><div><p class="muted" id="modalDesc"></p><div class="price" id="modalPrice"></div><ul id="modalFeatures"></ul><button class="btn" id="modalAdd">Add to Cart</button></div></div></div></div>
+  <div class="modal login-modal" id="loginModal"><div class="modal-box"><div class="modal-head"><h2>Login Minecraft</h2><button class="x" onclick="closeLogin()">×</button></div><div class="modal-content"><div><p class="muted">Form demo cho giao diện. Muốn login thật cần backend hoặc Tebex/CraftingStore.</p><div class="login-grid"><input placeholder="Minecraft username"><input placeholder="Email"><button class="btn" onclick="toast('Login demo thành công!');closeLogin()">Login Demo</button></div></div></div></div></div>
+  <div class="toast" id="toast">Đã copy IP server!</div>
+  <script>
+    const products=[
+      {name:'King Rank',cat:'rank',icon:'👑',price:199,tag:'POPULAR',desc:'Rank cao cấp với prefix vàng, kit mạnh, cosmetic và quyền lợi season.',features:['Prefix King màu vàng','Kit King mỗi ngày','8 home cá nhân','Particle vào server','Tag [KING]']},
+      {name:'Emperor Rank',cat:'rank',icon:'⚜️',price:299,tag:'BEST VALUE',desc:'Gói VIP đẳng cấp cho người chơi muốn nổi bật trong toàn server.',features:['Prefix Emperor','12 home cá nhân','Kit Emperor xịn','Priority join','Cosmetic riêng']},
+      {name:'Golden Crate Keys',cat:'key',icon:'🔑',price:49,tag:'HOT',desc:'Key mở rương nhận coin, item hiếm, cosmetic và phần thưởng đặc biệt.',features:['5 Golden Keys','Tỉ lệ item hiếm cao','Có coin bonus','Hợp cho người mới']},
+      {name:'Dragon Key Bundle',cat:'key',icon:'🐉',price:89,tag:'LIMITED',desc:'Bundle key giới hạn cho boss season, dungeon và sự kiện cuối tuần.',features:['5 Dragon Keys','Boss loot chance','Dungeon reward','Season limited']},
+      {name:'Coin Pack',cat:'coin',icon:'💰',price:39,tag:'',desc:'Gói coin dùng trong shop server, nâng cấp tiện ích và mua vật phẩm.',features:['50,000 coins','Nhận nhanh','Dùng trong shop','Không phá cân bằng']},
+      {name:'Mega Coin Pack',cat:'coin',icon:'🪙',price:99,tag:'VALUE',desc:'Gói coin lớn cho người chơi muốn bắt đầu nhanh hơn.',features:['150,000 coins','Bonus 10%','Dùng cho trade','Ưu đãi mùa mới']},
+      {name:'Sunrise Cosmetic',cat:'cosmetic',icon:'✨',price:69,tag:'EXCLUSIVE',desc:'Particle, tag, màu tên và hiệu ứng độc quyền chủ đề New Dawn.',features:['Sunrise Particle','Name color vàng cam','Join effect','Tag [SUNRISE]']},
+      {name:'Pet Phoenix',cat:'cosmetic',icon:'🔥',price:79,tag:'NEW',desc:'Pet phượng hoàng đi theo người chơi, hợp vibe bình minh New Dawn.',features:['Phoenix pet','Hiệu ứng lửa nhẹ','Không ảnh hưởng PvP','Cosmetic vĩnh viễn']},
+      {name:'Dawn King Bundle',cat:'rank',icon:'☀',price:399,tag:'EXCLUSIVE',desc:'Bundle độc quyền cao cấp nhất cho mùa Golden Sunrise.',features:['King Rank vĩnh viễn','10 Golden Keys','5 Dragon Keys','Sunrise particle','Tag [DAWN KING]']},
+      {name:'Founder Pack',cat:'cosmetic',icon:'🌌',price:499,tag:'RARE',desc:'Gói Founder giới hạn cho người ủng hộ server từ đầu.',features:['Founder badge','Priority join','Cosmetic season đầu','Hiệu ứng vào server','Quà khai mở season']}
+    ];
+    let currentFilter='all',cart=[],slideIndex=0;
+    const money=v=>v+'K';
+    function renderProducts(){const box=document.getElementById('products');box.innerHTML=products.map((p,i)=>`<div class="product reveal" data-cat="${p.cat}" data-name="${p.name.toLowerCase()} ${p.desc.toLowerCase()}">${p.tag?`<div class="tag">${p.tag}</div>`:''}<div class="p-img">${p.icon}</div><div class="p-body"><h3>${p.name}</h3><p>${p.desc}</p><div class="price">${money(p.price)}</div><div class="product-actions"><button class="btn ghost" onclick="openProduct(${i})">Details</button><button class="btn" onclick="addToCart(${i})">Buy</button></div></div></div>`).join('');applyFilters()}
+    function setFilter(f){currentFilter=f;document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b.dataset.filter===f));document.querySelectorAll('.cat').forEach((c,i)=>c.classList.toggle('active',['all','rank','key','coin','cosmetic'][i]===f));applyFilters()}
+    function applyFilters(){const q=document.getElementById('search').value.toLowerCase().trim();document.querySelectorAll('.product').forEach(card=>{const okCat=currentFilter==='all'||card.dataset.cat===currentFilter;const okText=!q||card.dataset.name.includes(q);card.classList.toggle('hide',!(okCat&&okText))})}
+    function addToCart(i){cart.push(products[i]);renderCart();toast(products[i].name+' đã thêm vào giỏ!')}
+    function addToCartByName(name){const i=products.findIndex(p=>p.name===name);if(i>-1)addToCart(i)}
+    function renderCart(){document.getElementById('cart-count').textContent=cart.length;const items=document.getElementById('cartItems');if(cart.length===0){items.innerHTML='<p class="muted">Giỏ hàng đang trống.</p>'}else{items.innerHTML=cart.map((p,i)=>`<div class="cart-item"><div class="cart-icon">${p.icon}</div><div><b>${p.name}</b><small>${money(p.price)}</small></div><button class="x" onclick="removeCart(${i})">×</button></div>`).join('')}document.getElementById('cartTotal').textContent=money(cart.reduce((s,p)=>s+p.price,0))}
+    function removeCart(i){cart.splice(i,1);renderCart()}function clearCart(){cart=[];renderCart()}function openCart(){document.getElementById('cartDrawer').classList.add('open');document.body.classList.add('no-scroll')}function closeCart(){document.getElementById('cartDrawer').classList.remove('open');document.body.classList.remove('no-scroll')}function checkoutDemo(){toast('Checkout demo thôi. Muốn mua thật cần Tebex/CraftingStore.')}function openProduct(i){const p=products[i];document.getElementById('modalTitle').textContent=p.name;document.getElementById('modalIcon').textContent=p.icon;document.getElementById('modalDesc').textContent=p.desc;document.getElementById('modalPrice').textContent=money(p.price);document.getElementById('modalFeatures').innerHTML=p.features.map(x=>`<li>${x}</li>`).join('');document.getElementById('modalAdd').onclick=()=>{addToCart(i);closeProduct()};document.getElementById('productModal').classList.add('open');document.body.classList.add('no-scroll')}function closeProduct(){document.getElementById('productModal').classList.remove('open');document.body.classList.remove('no-scroll')}function openLogin(){document.getElementById('loginModal').classList.add('open');document.body.classList.add('no-scroll')}function closeLogin(){document.getElementById('loginModal').classList.remove('open');document.body.classList.remove('no-scroll')}
+    function copyText(text){navigator.clipboard.writeText(text).then(()=>toast('Đã copy IP server!'))}function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1900)}
+    function toggleMenu(){document.getElementById('menu').classList.toggle('open')}function toggleTheme(){const b=document.body;b.dataset.theme=b.dataset.theme==='dark'?'light':'dark'}
+    function setSlide(i){slideIndex=i;document.querySelectorAll('.slide').forEach((s,idx)=>s.classList.toggle('active',idx===i));document.querySelectorAll('.slider-dot').forEach((d,idx)=>d.classList.toggle('active',idx===i))}setInterval(()=>setSlide((slideIndex+1)%3),5200);
+    function makeParticles(){const box=document.getElementById('particles');for(let i=0;i<58;i++){const p=document.createElement('span');p.className='particle';p.style.left=Math.random()*100+'%';p.style.bottom=(-10-Math.random()*100)+'px';p.style.animationDuration=(8+Math.random()*13)+'s';p.style.animationDelay=(Math.random()*8)+'s';p.style.opacity=(.35+Math.random()*.65).toFixed(2);box.appendChild(p)}}
+    function fakeStatus(){const n=420+Math.floor(Math.random()*140);document.getElementById('online-count').textContent=n;document.getElementById('online-bar').style.width=(n/1000*100)+'%'}setInterval(fakeStatus,3000);
+    const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});document.querySelectorAll('.reveal-on-scroll').forEach(el=>observer.observe(el));
+    document.querySelectorAll('.drawer,.modal').forEach(el=>el.addEventListener('click',e=>{if(e.target===el){el.classList.remove('open');document.body.classList.remove('no-scroll')}}));
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.querySelectorAll('.drawer,.modal').forEach(el=>el.classList.remove('open'));document.body.classList.remove('no-scroll')}});
+    renderProducts();renderCart();makeParticles();fakeStatus();
+  
+    // ===== ULTRA VIP SMART SYSTEMS =====
+    function toggleCommandbar(){
+      const box=document.getElementById('vipCommandbar');
+      box.classList.toggle('open');
+      if(box.classList.contains('open')){
+        setTimeout(()=>document.getElementById('vipCommandInput').focus(),60);
+      }
+    }
+
+    document.addEventListener('keydown',e=>{
+      if((e.ctrlKey || e.metaKey) && e.key.toLowerCase()==='k'){
+        e.preventDefault();
+        toggleCommandbar();
+      }
+    });
+
+    const cmdInput=document.getElementById('vipCommandInput');
+    if(cmdInput){
+      cmdInput.addEventListener('input',e=>{
+        const v=e.target.value.toLowerCase().trim();
+        const search=document.getElementById('search');
+        if(['copy','ip'].includes(v)){copyText('vuaminecraft.online');return}
+        if(v==='cart'){openCart();return}
+        if(v==='login'){openLogin();return}
+        if(search){search.value=v;applyFilters();location.hash='store'}
+      });
+    }
+
+    function vipCanvas(){
+      const c=document.getElementById('vip-canvas');
+      if(!c) return;
+      const ctx=c.getContext('2d');
+      let w,h,ps=[];
+      function resize(){
+        w=c.width=innerWidth;h=c.height=innerHeight;
+        ps=Array.from({length:95},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*2+1,vx:(Math.random()-.5)*.28,vy:(Math.random()-.5)*.28,a:Math.random()*.55+.16}));
+      }
+      function loop(){
+        ctx.clearRect(0,0,w,h);
+        for(const p of ps){
+          p.x+=p.vx;p.y+=p.vy;
+          if(p.x<0)p.x=w;if(p.x>w)p.x=0;if(p.y<0)p.y=h;if(p.y>h)p.y=0;
+          ctx.beginPath();
+          ctx.fillStyle=`rgba(255,255,255,${p.a})`;
+          ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+          ctx.fill();
+        }
+        for(let i=0;i<ps.length;i++){
+          for(let j=i+1;j<ps.length;j++){
+            const a=ps[i],b=ps[j],d=Math.hypot(a.x-b.x,a.y-b.y);
+            if(d<120){
+              ctx.strokeStyle=`rgba(85,247,255,${.08*(1-d/120)})`;
+              ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();
+            }
+          }
+        }
+        requestAnimationFrame(loop);
+      }
+      resize();loop();addEventListener('resize',resize);
+    }
+
+    function updateProgress(){
+      const el=document.getElementById('vipProgress');
+      if(!el) return;
+      const max=document.documentElement.scrollHeight-innerHeight;
+      el.style.width=(scrollY/max*100)+'%';
+    }
+    addEventListener('scroll',updateProgress,{passive:true});
+
+    document.addEventListener('mousemove',e=>{
+      document.querySelectorAll('.product').forEach(card=>{
+        const r=card.getBoundingClientRect();
+        const x=((e.clientX-r.left)/r.width)*100;
+        const y=((e.clientY-r.top)/r.height)*100;
+        if(x>=0&&x<=100&&y>=0&&y<=100){
+          card.style.setProperty('--mx',x+'%');
+          card.style.setProperty('--my',y+'%');
+        }
+      });
+    });
+
+    function vipLivePulse(){
+      const news=[
+        '🔥 Dawn King Bundle đang hot!',
+        '🌈 Sunrise Cosmetic vừa được thêm vào giỏ!',
+        '⚡ Nhấn Ctrl + K để tìm nhanh sản phẩm!',
+        '🎁 Founder Pack đang là gói giới hạn!',
+        '⛏ Copy IP và vào server ngay!'
+      ];
+      setInterval(()=>toast(news[Math.floor(Math.random()*news.length)]),15000);
+    }
+
+    vipCanvas();
+    updateProgress();
+    vipLivePulse();
+
+  
+    // ===== OMEGA MAX LOGIC =====
+    function toggleOmegaAI(){document.getElementById('omegaAI').classList.toggle('open')}
+    
+    // ===== NEW DAWN MASTER KNOWLEDGE BOT - FREE LOCAL AI =====
+    const ND_BOT_MEMORY_KEY='newdawn_master_knowledge_bot_v3';
+
+    const ND_MASTER={
+      server:{name:'New Dawn',ip:'vuaminecraft.online',style:'survival RPG premium, economy, crate, cosmetic, dungeon, event'},
+      products:{
+        coin:{name:'Coin Pack',bestFor:'người mới, người cần vốn ban đầu, người thích cày economy',strengths:['ổn định','dễ hiểu','ít rủi ro hơn key','dùng được ngay trong /shop hoặc trade'],weakness:'không tạo cảm giác nổi bật như rank/cosmetic',advice:'mua vừa đủ để khởi đầu, đừng mua quá nhiều làm mất cảm giác survival'},
+        key:{name:'Golden/Dragon Keys',bestFor:'người thích mở crate, event, boss, cảm giác may mắn',strengths:['vui','có thể ra đồ hiếm','hợp sự kiện'],weakness:'có yếu tố may rủi, không chắc lợi như rank/coin',advice:'người mới nên thử Golden Keys, người đi boss/event nhiều mới nên chọn Dragon Key Bundle'},
+        rank:{name:'King/Emperor Rank',bestFor:'người chơi lâu dài, cần tiện ích mỗi ngày, muốn prefix đẹp',strengths:['giá trị lâu dài','prefix đẹp','kit/home/tiện ích ổn định'],weakness:'nếu nghỉ sớm thì không tận dụng hết giá trị',advice:'chọn King Rank nếu muốn cân bằng giữa giá và lợi ích'},
+        bundle:{name:'Dawn King Bundle',bestFor:'người muốn gói nổi bật nhất, mua một lần đủ bộ',strengths:['rank + key + cosmetic','đẹp','đáng chú ý','cảm giác VIP rõ'],weakness:'giá cao hơn, không cần thiết nếu chỉ chơi thử',advice:'chỉ nên chọn khi đã chắc sẽ chơi lâu hoặc muốn ủng hộ server mạnh'},
+        founder:{name:'Founder Pack',bestFor:'người thích sưu tầm, badge hiếm, cảm giác đồng hành từ đầu',strengths:['hiếm','độc quyền','giá trị kỷ niệm'],weakness:'thiên về sưu tầm hơn là lợi ích cày',advice:'không nên mua nếu mục tiêu là mạnh nhanh; nên mua nếu thích độ hiếm'},
+        cosmetic:{name:'Sunrise Cosmetic / Pet Phoenix',bestFor:'người thích đẹp, roleplay, đứng spawn nổi bật',strengths:['không pay-to-win','đẹp','hợp theme New Dawn'],weakness:'không giúp cày nhanh',advice:'chọn khi đã ổn đồ cơ bản hoặc muốn nhân vật có chất riêng'}
+      },
+      survival:{
+        start:['đọc luật ở spawn','/rtp để tìm đất sống','kiếm gỗ đá thức ăn','dựng nhà nhỏ','/sethome ngay','farm hoặc đào khoáng','bán đồ bằng /shop','nâng gear rồi đi boss/dungeon'],
+        mistakes:['đi quá xa mà chưa /sethome','mang hết đồ quý đi dungeon','tin người lạ giữ đồ','không chụp bằng chứng khi gặp lỗi','xây nhà sát spawn hoặc nơi đông người'],
+        economy:['farm nông sản dễ ổn định','đào khoáng có vốn nhanh','bán đồ thừa thay vì vứt','theo dõi item hot theo mùa','đừng phá giá thị trường quá mạnh'],
+        boss:['đi theo team','mang đồ ăn/potion','để trống inventory','không mang full đồ quý','đọc thông báo event trước khi vào']
+      },
+      support:{
+        missingPurchase:['username Minecraft','gói đã mua','ảnh bill','thời gian giao dịch','mã đơn nếu có','email/Discord liên hệ'],
+        redFlags:['staff không bao giờ hỏi mật khẩu','không chuyển khoản qua người lạ','không tin link lạ giả store','không gửi API key/token/bill riêng tư vào chat công khai']
+      },
+      commands:{'/spawn':'về spawn chính','/rtp':'dịch chuyển ngẫu nhiên ra khu sinh tồn','/shop':'mở shop mua bán','/sethome':'lưu vị trí nhà','/home':'quay về nhà','/sit':'ngồi xuống','/skills':'xem kỹ năng nếu server bật AuraSkills','/ah':'chợ người chơi nếu server có bật','/warp':'xem khu dịch chuyển nếu server có bật'},
+      serverOps:{
+        performance:['pregenerate world bằng Chunky/FastChunkPregenerator','giữ view-distance/simulation-distance hợp lý','dùng spark để đo lag thật','tránh plugin reload bằng PlugMan trên production','giảm entity quá xa người chơi','kiểm soát hopper/redstone/farm quá lớn'],
+        trust:['ghi rõ điều khoản mua hàng','có Discord ticket','có log thanh toán','có chính sách refund rõ','không bán quá pay-to-win'],
+        store:['ảnh gói phải rõ','mô tả ngắn nhưng đủ','giá nổi bật','so sánh gói','FAQ lỗi mua hàng','nút copy IP và Discord dễ thấy']
+      }
+    };
+
+    function ndEscapeHTML(text){return String(text).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[m]));}
+    function ndNormalize(text){return String(text||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/[^\w\s/.,:-]/g,' ').replace(/\s+/g,' ').trim();}
+    function ndLoadMemory(){try{return JSON.parse(localStorage.getItem(ND_BOT_MEMORY_KEY)||'{"name":"","lastTopic":"","messages":0,"budget":"","playstyle":"","intent":"","lastProduct":""}');}catch(e){return {name:'',lastTopic:'',messages:0,budget:'',playstyle:'',intent:'',lastProduct:''};}}
+    function ndSaveMemory(mem){try{localStorage.setItem(ND_BOT_MEMORY_KEY,JSON.stringify(mem));}catch(e){}}
+    function ndHas(t, words){return words.some(w=>t.includes(ndNormalize(w)));}
+    function ndExtractName(raw){const m=String(raw).match(/(?:tôi tên là|toi ten la|tên tôi là|ten toi la|mình tên là|minh ten la|gọi tôi là|goi toi la|call me)\s+([a-zA-Z0-9_À-ỹ ]{2,28})/i);return m?m[1].trim().split(/\s+/).slice(0,3).join(' '):'';}
+
+    function ndDetectBudget(t){
+      if(ndHas(t,['free','mien phi','miễn phí','khong tien','không tiền'])) return 'free';
+      if(ndHas(t,['re','rẻ','it tien','ít tiền','tiet kiem','tiết kiệm','50k','duoi 50','dưới 50','ngheo','rẻ nhất'])) return 'cheap';
+      if(ndHas(t,['100k','200k','vua tien','vừa tiền','tam tam','tầm tầm','khong qua dat','không quá đắt'])) return 'medium';
+      if(ndHas(t,['max','xin nhat','xịn nhất','vip nhat','khong quan trong tien','không quan trọng tiền','dinh nhat','đỉnh nhất','đắt cũng được'])) return 'premium';
+      return '';
+    }
+
+    function ndDetectPlaystyle(t){
+      if(ndHas(t,['pvp','combat','danh nhau','đánh nhau','chien dau','chiến đấu','try hard'])) return 'pvp';
+      if(ndHas(t,['build','xay nha','xây nhà','trang tri','trang trí','nha dep','nhà đẹp','builder'])) return 'builder';
+      if(ndHas(t,['farm','cay','cày','dao khoang','đào khoáng','kiem tien','kiếm tiền','economy','shop'])) return 'farmer';
+      if(ndHas(t,['boss','dungeon','loot','phieu luu','phiêu lưu','adventure','event'])) return 'adventurer';
+      if(ndHas(t,['dep','đẹp','cosmetic','particle','pet','hieu ung','hiệu ứng','skin','roleplay'])) return 'cosmetic';
+      if(ndHas(t,['suu tam','sưu tầm','hiem','hiếm','limited','doc quyen','độc quyền','founder'])) return 'collector';
+      return '';
+    }
+
+    function ndDetectIntent(t){
+      if(ndHas(t,['nen mua','nên mua','tu van','tư vấn','goi nao','gói nào','mua gi','mua gì','chon gi','chọn gì','dang mua','đáng mua'])) return 'recommend';
+      if(ndHas(t,['loi','lỗi','chua nhan','chưa nhận','khong nhan','không nhận','mat tien','mất tiền','refund','hoan tien','hoàn tiền'])) return 'support';
+      if(ndHas(t,['vao server','vào server','ip','dia chi','địa chỉ','join'])) return 'join';
+      if(ndHas(t,['survival','sinh ton','sinh tồn','moi vao','mới vào','rtp','sethome'])) return 'survival';
+      if(ndHas(t,['setup','toi uu','tối ưu','lag','server','plugin','host','web','website','store'])) return 'ops';
+      if(ndHas(t,['so sanh','so sánh','compare','khac nhau','khác nhau'])) return 'compare';
+      return '';
+    }
+
+    function ndProductList(){
+      if(typeof products==='undefined') return 'King Rank, Emperor Rank, Golden Keys, Dragon Keys, Coin Pack, Sunrise Cosmetic, Pet Phoenix, Dawn King Bundle và Founder Pack';
+      return products.map(p=>`${p.icon||'•'} ${p.name}${p.price?` (${p.price}K)`:''}`).join(', ');
+    }
+
+    function ndPickPackage(t, mem){
+      const budget=ndDetectBudget(t)||mem.budget||'';
+      const style=ndDetectPlaystyle(t)||mem.playstyle||'';
+      if(budget==='free') return {key:'free',...ND_MASTER.products.coin};
+      if(budget==='cheap') return {key:'coin',...ND_MASTER.products.coin};
+      if(budget==='premium') return {key:'bundle',...ND_MASTER.products.bundle};
+      if(style==='collector') return {key:'founder',...ND_MASTER.products.founder};
+      if(style==='cosmetic' || style==='builder') return {key:'cosmetic',...ND_MASTER.products.cosmetic};
+      if(style==='adventurer') return {key:'key',...ND_MASTER.products.key};
+      if(style==='pvp') return {key:'rank',...ND_MASTER.products.rank};
+      if(style==='farmer') return {key:'coin',...ND_MASTER.products.coin};
+      if(ndHas(t,['key','crate','ruong','rương','mo ruong','mở rương'])) return {key:'key',...ND_MASTER.products.key};
+      if(ndHas(t,['rank','vip','king','emperor','prefix','quyen','quyền'])) return {key:'rank',...ND_MASTER.products.rank};
+      if(ndHas(t,['coin','tien','tiền','shop','money'])) return {key:'coin',...ND_MASTER.products.coin};
+      if(ndHas(t,['founder','hiem','hiếm','limited','doc quyen','độc quyền'])) return {key:'founder',...ND_MASTER.products.founder};
+      if(ndHas(t,['cosmetic','particle','pet','phoenix','dep','đẹp'])) return {key:'cosmetic',...ND_MASTER.products.cosmetic};
+      return {key:'bundle',...ND_MASTER.products.bundle};
+    }
+
+    function ndOneLineList(arr){return arr.join(', ');}
+
+    function ndReplyMasterAdvice(t, mem){
+      const p=ndPickPackage(t, mem);
+      if(p.key==='free') return 'Nếu chưa muốn nạp tiền thì đừng ép mua. Cứ chơi survival trước: /rtp tìm đất, /sethome lưu nhà, farm/đào khoáng bán /shop. Khi đã chắc thích server rồi hãy mua Coin Pack nhỏ hoặc King Rank.';
+      let warning='';
+      if(p.key==='key') warning='Nhưng nhớ: key có yếu tố may rủi, vui là chính; nếu muốn chắc chắn thì rank/coin ổn hơn.';
+      if(p.key==='bundle') warning='Chỉ nên mua nếu ông chắc sẽ chơi lâu hoặc muốn ủng hộ server mạnh, vì gói này thiên về “đủ bộ VIP”.';
+      if(p.key==='founder') warning='Gói này không phải để mạnh nhanh, mà để lấy độ hiếm và dấu ấn người chơi đời đầu.';
+      return `Tôi chốt theo kinh nghiệm: ${p.name} hợp nhất. Lý do: ${p.advice || p.reason || p.bestFor}. Điểm mạnh là ${ndOneLineList(p.strengths||[])}. Điểm cần cân nhắc: ${p.weakness || 'không có nhược điểm lớn nếu đúng nhu cầu'}. ${warning}`;
+    }
+
+    function ndSupportAnswer(lead){return `${lead}vụ mua xong chưa nhận thì xử lý theo checklist staff: cần ${ND_MASTER.support.missingPurchase.join(', ')}. Đừng gửi mật khẩu hay token. Nếu có bill nhưng chưa nhận, mở ticket Discord và ghi ngắn gọn để staff dò log nhanh.`;}
+
+    function ndOpsAnswer(t, lead){
+      if(ndHas(t,['lag','giat','giật','toi uu','tối ưu','mượt','performance','host'])) return `${lead}muốn server mượt thì đừng đoán mò. Dùng spark xem lag từ đâu, pregenerate world bằng Chunky/FastChunkPregenerator, giữ view-distance/simulation-distance hợp lý, kiểm soát hopper/redstone/farm lớn và tránh reload plugin bằng PlugMan trên production. Làm đúng thứ tự này hiệu quả hơn cài thêm plugin lung tung.`;
+      if(ndHas(t,['web','website','store','ui','giao dien','giao diện','chuyen nghiep','chuyên nghiệp'])) return `${lead}muốn store nhìn như máy chủ lớn thì ưu tiên niềm tin trước hiệu ứng: ảnh banner riêng, logo thật, mô tả gói rõ, bảng so sánh, FAQ mua hàng, Discord ticket, chính sách refund và nút copy IP dễ thấy. Hiệu ứng chỉ nên vừa đủ để không đơ máy.`;
+      if(ndHas(t,['thanh toan','thanh toán','payos','tebex','craftingstore','nap tu dong','nạp tự động'])) return `${lead}nạp tự động chuẩn nhất là: cổng thanh toán → webhook → backend xác minh → lưu đơn → RCON/console trao rank/coin. Không nên để frontend tự cộng đồ vì người chơi có thể sửa code.`;
+      return `${lead}vận hành server/store nên đi theo 3 trụ: mượt, đáng tin, dễ dùng. Mượt thì đo bằng spark; đáng tin thì có log/ticket/refund rõ; dễ dùng thì store phải có mô tả gói, so sánh, FAQ và copy IP.`;
+    }
+
+    function ndSurvivalAnswer(t, lead){
+      if(ndHas(t,['kiem coin','kiếm coin','cay tien','cày tiền','farm tien','farm tiền'])) return `${lead}cày coin ổn định nhất là farm nông sản + đào khoáng + bán đồ thừa bằng /shop. Đi dungeon/boss chỉ nên xem như nguồn loot thêm, vì rủi ro chết/mất thời gian cao hơn. Người mới nên xây farm nhỏ trước rồi mới đi event.`;
+      if(ndHas(t,['bi giet','bị giết','mat do','mất đồ','an toan','an toàn','bao ve','bảo vệ'])) return `${lead}để an toàn: /sethome ngay khi có nhà, không mang full đồ quý đi xa, không share quyền cho người lạ, không trade ngoài hệ thống, và khi bị lỗi/phá thì chụp bằng chứng trước khi thoát game.`;
+      if(ndHas(t,['boss','dungeon','di boss','đi boss'])) return `${lead}đi boss/dungeon cần gear, đồ ăn, potion, team và inventory trống. Đừng đi một mình nếu chưa biết cơ chế boss. Loot ngon nhưng rủi ro cũng cao, nên chuẩn bị như đi raid nhỏ.`;
+      return `${lead}lộ trình người mới: ${ND_MASTER.survival.start.join(' → ')}. Sai lầm hay gặp là ${ND_MASTER.survival.mistakes.slice(0,3).join(', ')}. Làm chậm mà chắc sẽ đỡ nản hơn cắm đầu đi xa rồi mất nhà.`;
+    }
+
+    function ndCompareAnswer(lead){return `${lead}so theo mục tiêu nhé: Coin Pack thực dụng nhất, Key vui nhất nhưng may rủi, King Rank ổn định nhất cho chơi lâu, Dawn King Bundle nổi bật nhất, Founder Pack hiếm nhất. Nếu tôi phải chọn cho đa số người chơi: người mới lấy Coin Pack nhỏ; người chơi lâu lấy King Rank; muốn VIP thật sự lấy Dawn King Bundle.`;}
+
+    function ndMasterReply(question){
+      const raw=String(question||'').trim();
+      const t=ndNormalize(raw);
+      const mem=ndLoadMemory();
+      mem.messages=(mem.messages||0)+1;
+      const nameMatch=ndExtractName(raw); if(nameMatch) mem.name=nameMatch;
+      const budget=ndDetectBudget(t); if(budget) mem.budget=budget;
+      const style=ndDetectPlaystyle(t); if(style) mem.playstyle=style;
+      const intent=ndDetectIntent(t); if(intent) mem.intent=intent;
+      const lead=mem.name?`${mem.name} ơi, `:'';
+      let topic='general', reply='';
+
+      if(!t){topic='empty'; reply='Ông nhắn câu hỏi vào là tôi phân tích liền nha.';}
+      else if(nameMatch){topic='name'; reply=`Ok ${nameMatch}, tôi nhớ rồi. Từ giờ ông hỏi tự nhiên, tôi sẽ tư vấn theo kiểu staff có kinh nghiệm chứ không trả lời máy móc.`;}
+      else if(ndHas(t,['chao','chào','hello','hi','helo','alo','hey'])){topic='hello'; reply=`${lead}tôi đây 👋 Ông muốn tôi tư vấn mua gói, chỉ cách chơi survival, xử lý lỗi store hay góp ý tối ưu server/web? Cứ nói tự nhiên, tôi sẽ chốt theo kinh nghiệm.`;}
+      else if(ndHas(t,['cam on','cảm ơn','thanks','thank','ok roi','ok rồi'])){topic='thanks'; reply=`Không có gì ${mem.name||'ông'} 🔥 Khi nào cần chốt quyết định mua gói hoặc xử lý lỗi store thì hỏi tiếp, tôi phân tích cho gọn.`;}
+      else if(intent==='join'){topic='join'; reply=`${lead}IP server là ${ND_MASTER.server.ip}. Vào Minecraft → Multiplayer → Add Server → nhập IP đó. Nếu không vào được, kiểm tra phiên bản, mạng, server có restart không, rồi chụp lỗi gửi staff.`; try{copyText(ND_MASTER.server.ip)}catch(e){}}
+      else if(intent==='recommend'){topic='recommend'; reply=`${lead}${ndReplyMasterAdvice(t, mem)} Nếu muốn tôi chốt chính xác hơn, nói thêm ngân sách và ông chơi kiểu PvP, cày tiền, đi boss hay thích đẹp.`;}
+      else if(intent==='support'){topic='support'; reply=ndSupportAnswer(lead);}
+      else if(intent==='survival'){topic='survival'; reply=ndSurvivalAnswer(t, lead);}
+      else if(intent==='ops'){topic='ops'; reply=ndOpsAnswer(t, lead);}
+      else if(intent==='compare'){topic='compare'; reply=ndCompareAnswer(lead);}
+      else if(ndHas(t,['rank','vip','king','emperor','prefix','home','kit','quyen','quyền'])){topic='rank'; reply=`${lead}rank đáng ở chỗ dùng lâu dài, không phải vì mạnh nhất ngay lập tức. King Rank hợp đa số người chơi vì cân bằng giá/lợi ích. Emperor hoặc Dawn King hợp người muốn nổi bật hơn. Nếu server muốn uy tín, rank nên bán tiện ích và cosmetic, tránh bán lợi thế quá pay-to-win.`;}
+      else if(ndHas(t,['key','crate','ruong','rương','dragon','golden','mo ruong','mở rương'])){topic='key'; reply=`${lead}key tạo cảm giác vui vì có hồi hộp, nhưng bản chất là may rủi. Golden Keys hợp người mới; Dragon Keys hợp event/boss. Đừng xem key là gói “chắc lời”; nếu muốn chắc thì coin/rank tốt hơn.`;}
+      else if(ndHas(t,['coin','tien','tiền','money','economy','shop','trade','chợ'])){topic='coin'; reply=`${lead}coin là xương sống economy. Dùng tốt nhất khi người chơi cần vốn ban đầu, mua đồ /shop hoặc trade. Nhưng store không nên bán coin quá rẻ hoặc quá nhiều, vì sẽ làm lạm phát và phá giá đồ trong server.`;}
+      else if(ndHas(t,['cosmetic','particle','pet','phoenix','dep','đẹp','hieu ung','hiệu ứng','skin'])){topic='cosmetic'; reply=`${lead}cosmetic là loại bán sạch nhất: đẹp, có cá tính, ít gây pay-to-win. Nếu New Dawn muốn chuyên nghiệp lâu dài thì nên đẩy cosmetic, badge, particle, pet, màu tên hơn là bán sức mạnh quá nhiều.`;}
+      else if(ndHas(t,['boss','dungeon','loot','drop','event'])){topic='boss'; reply=`${lead}boss/dungeon nên được xem là nội dung mid-game: cần chuẩn bị gear, đồ ăn, potion và team. Về thiết kế server, loot boss nên hấp dẫn nhưng không phá economy; item quá mạnh sẽ làm người mới nản.`;}
+      else if(ndHas(t,['lenh','lệnh','command','/spawn','/rtp','/shop','/home','/sethome','/warp','/ah'])){topic='commands'; reply=`${lead}lệnh cốt lõi: /spawn về spawn, /rtp tìm đất sống, /sethome lưu nhà, /home quay về, /shop mua bán, /ah chợ người chơi nếu có, /warp xem khu dịch chuyển. Người mới chỉ cần nhớ 5 lệnh đầu là chơi ổn.`;}
+      else if(ndHas(t,['danh sach','sản phẩm','san pham','co gi','có gì','list','ban nhung gi','bán những gì'])){topic='products'; reply=`${lead}store hiện có: ${ndProductList()}. Theo kinh nghiệm store, nên chia sản phẩm thành 5 nhóm rõ: Rank, Key, Coin, Cosmetic, Bundle. Người chơi dễ hiểu hơn và tỷ lệ mua cũng tốt hơn.`;}
+      else if(t.length<5){topic='short'; reply=`${lead}ông nói rõ hơn xíu nha. Ông đang hỏi về mua gói, survival, lỗi store, web hay tối ưu server?`;}
+      else{topic='fallback'; const p=ndPickPackage(t, mem); reply=`${lead}tôi hiểu ý chung, nhưng câu này còn rộng. Nếu xét theo New Dawn thì tôi sẽ phân tích như này: nếu liên quan mua gói, ${p.name} đáng cân nhắc vì ${p.reason || p.advice || p.bestFor}. Nếu liên quan vận hành server, ưu tiên mượt + uy tín + dễ dùng trước, hiệu ứng chỉ là phần phụ. Ông nói thêm mục tiêu là “kiếm tiền”, “đẹp”, “mạnh”, “mượt” hay “uy tín” thì tôi chốt sâu hơn.`;}
+
+      mem.lastTopic=topic; ndSaveMemory(mem); return {reply, topic};
+    }
+
+    function ndQuickActions(topic){
+      const sets={recommend:['Tư vấn theo ngân sách thấp','Tôi muốn gói VIP nhất','So sánh rank key coin'],support:['Mua xong chưa nhận thì sao?','Ticket cần ghi gì?','Cách tránh scam'],survival:['Tôi mới vào server thì làm gì?','Cách cày coin survival','Đi boss cần chuẩn bị gì?'],ops:['Làm web store uy tín hơn','Tối ưu server bớt lag','Nạp tự động nên làm sao?'],general:['Tư vấn gói đáng mua','Cách vào server','Cách chơi survival hiệu quả']};
+      const arr=sets[topic]||sets.general;
+      return `<div class="omega-msg bot" style="display:flex;gap:8px;flex-wrap:wrap">${arr.map(x=>`<button class="btn small ghost" onclick="ndAskChip('${ndEscapeHTML(x)}')">${ndEscapeHTML(x)}</button>`).join('')}</div>`;
+    }
+
+    function ndAskChip(text){const input=document.getElementById('omegaAIInput'); if(input){input.value=text;omegaAsk();}}
+
+    function omegaAsk(){
+      const input=document.getElementById('omegaAIInput');
+      const body=document.getElementById('omegaAIBody');
+      const q=input.value.trim();
+      if(!q)return;
+      body.insertAdjacentHTML('beforeend',`<div class="omega-msg"><b>Bạn:</b> ${ndEscapeHTML(q)}</div>`);
+      input.value='';
+      const loadingId='nd-master-thinking-'+Date.now();
+      const thinking=['đang phân tích nhu cầu...','đang so với kinh nghiệm store...','đang chốt câu trả lời gọn nhất...'][Math.floor(Math.random()*3)];
+      body.insertAdjacentHTML('beforeend',`<div class="omega-msg bot" id="${loadingId}"><b>Assistant:</b> ${thinking}</div>`);
+      body.scrollTop=body.scrollHeight;
+      setTimeout(()=>{
+        document.getElementById(loadingId)?.remove();
+        const result=ndMasterReply(q);
+        body.insertAdjacentHTML('beforeend',`<div class="omega-msg bot"><b>Assistant:</b> ${ndEscapeHTML(result.reply)}</div>`);
+        const mem=ndLoadMemory();
+        if((mem.messages||0)%3===1) body.insertAdjacentHTML('beforeend',ndQuickActions(result.topic));
+        body.scrollTop=body.scrollHeight;
+      },260+Math.min(650,q.length*6));
+    }
+
+    function ndWarmOpen(){
+      const body=document.getElementById('omegaAIBody');
+      if(!body || body.dataset.masterWarm)return;
+      body.dataset.masterWarm='1';
+      setTimeout(()=>{body.insertAdjacentHTML('beforeend',`<div class="omega-msg bot"><b>Assistant:</b> Tôi đã bật chế độ Master local: không cần API, nhưng có kho kiến thức lớn hơn về store, survival, economy, support và vận hành server.</div>`); body.scrollTop=body.scrollHeight;},450);
+    }
+
+    const oldToggleOmegaAI=toggleOmegaAI;
+    toggleOmegaAI=function(){oldToggleOmegaAI(); if(document.getElementById('omegaAI')?.classList.contains('open')) ndWarmOpen();};
+        const aiInput=document.getElementById('omegaAIInput');
+    if(aiInput) aiInput.addEventListener('keydown',e=>{if(e.key==='Enter')omegaAsk()});
+
+    function togglePerformance(){
+      document.body.classList.toggle('performance');
+      toast(document.body.classList.contains('performance')?'Đã bật chế độ mượt nhẹ':'Đã bật lại hiệu ứng VIP');
+    }
+
+    function omegaCursor(){
+      const cur=document.getElementById('omegaCursor');
+      const spot=document.getElementById('omegaSpotlight');
+      if(!cur || !spot) return;
+      addEventListener('mousemove',e=>{
+        cur.style.left=e.clientX+'px';cur.style.top=e.clientY+'px';
+        spot.style.setProperty('--sx',e.clientX+'px');
+        spot.style.setProperty('--sy',e.clientY+'px');
+      },{passive:true});
+    }
+
+    function omegaCountdown(){
+      let total=2*3600+45*60+30;
+      setInterval(()=>{
+        total=Math.max(0,total-1);
+        const h=String(Math.floor(total/3600)).padStart(2,'0');
+        const m=String(Math.floor(total%3600/60)).padStart(2,'0');
+        const s=String(total%60).padStart(2,'0');
+        const H=document.getElementById('odH'),M=document.getElementById('odM'),S=document.getElementById('odS');
+        if(H){H.textContent=h;M.textContent=m;S.textContent=s}
+      },1000);
+    }
+
+    function omegaProductBoost(){
+      setTimeout(()=>{
+        document.querySelectorAll('.product').forEach((p,i)=>{
+          if(i===0 || i===8) p.classList.add('omega-featured');
+        });
+      },200);
+    }
+
+    function omegaHotNotifications(){
+      const msg=[
+        '🎁 Mẹo: Ctrl + K để tìm nhanh sản phẩm.',
+        '🤖 Bấm nút robot để hỏi trợ lý store.',
+        '🔥 Dawn King Bundle đang là gói nổi bật.',
+        '🛡 FAQ đã có hướng dẫn nếu nhập sai tên.',
+        '⚙ Máy yếu thì bật Performance Mode.'
+      ];
+      setInterval(()=>toast(msg[Math.floor(Math.random()*msg.length)]),18000);
+    }
+
+    omegaCursor();
+    omegaCountdown();
+    omegaProductBoost();
+    omegaHotNotifications();
+
+  
+    // ===== HYPERMAX FINAL LOGIC =====
+    let hyper=[];
+    function setAccent(name){
+      document.body.dataset.accent=name;
+      toast('Đã đổi theme: '+name);
+    }
+    function toggleInspector(){document.getElementById('hyperInspector').classList.toggle('open')}
+    function toggle(){
+      render();
+      document.getElementById('hyperPanel').classList.toggle('open');
+    }
+    function add(name){
+      const p=products.find(x=>x.name===name);
+      if(!p)return;
+      if(!hyper.find(x=>x.name===name)){
+        hyper.push(p);
+        toast('Đã lưu wishlist: '+name);
+      }else{
+        hyper=hyper.filter(x=>x.name!==name);
+        toast('Đã bỏ wishlist: '+name);
+      }
+      render();
+      markWishButtons();
+    }
+    function render(){
+      const box=document.getElementById('hyperItems');
+      if(!box)return;
+      if(!hyper.length){
+        box.innerHTML='<p class="muted" style="margin-top:14px"> đang trống.</p>';return;
+      }
+      box.innerHTML=hyper.map(p=>`<div class="hyper-wish-item"><span>${p.icon} <b>${p.name}</b><br><small class="muted">${money(p.price)}</small></span><button class="btn small" onclick="addToCartByName('${p.name}')">Add</button></div>`).join('');
+    }
+    function markWishButtons(){
+      document.querySelectorAll('.hyper-wishlist-heart').forEach(b=>{
+        b.classList.toggle('saved',!!hyper.find(x=>x.name===b.dataset.name));
+      });
+    }
+    function hyperRecommend(type,btn){
+      document.querySelectorAll('.hyper-choices button').forEach(b=>b.classList.remove('active'));
+      btn.classList.add('active');
+      const map={
+        newbie:{icon:'💰',name:'Coin Pack',text:'Người mới nên có coin để mua vật phẩm, trade và khởi đầu dễ hơn.'},
+        rank:{icon:'👑',name:'King Rank',text:'Chơi lâu dài nên có rank để có prefix, tiện ích và quyền lợi ổn định.'},
+        crate:{icon:'🐉',name:'Dragon Key Bundle',text:'Thích may mắn, boss và event thì Dragon Key Bundle hợp nhất.'},
+        exclusive:{icon:'☀',name:'Dawn King Bundle',text:'Muốn nổi bật nhất thì chọn gói độc quyền cao cấp nhất của New Dawn.'}
+      };
+      const r=map[type];
+      document.getElementById('hyperResult').innerHTML=`<div class="big">${r.icon}</div><h3>${r.name}</h3><p class="muted">${r.text}</p><button class="btn" onclick="addToCartByName('${r.name}')">Thêm gói được gợi ý</button>`;
+    }
+
+    const oldRenderProducts=renderProducts;
+    renderProducts=function(){
+      oldRenderProducts();
+      document.querySelectorAll('.product').forEach(card=>{
+        const name=card.querySelector('h3')?.textContent?.trim();
+        if(name && !card.querySelector('.hyper-wishlist-heart')){
+          const heart=document.createElement('button');
+          heart.className='hyper-wishlist-heart';
+          heart.textContent='♡';
+          heart.dataset.name=name;
+          heart.onclick=(e)=>{e.stopPropagation();add(name)};
+          card.appendChild(heart);
+        }
+      });
+      markWishButtons();
+    }
+
+    const oldAddToCart=addToCart;
+    addToCart=function(i){
+      oldAddToCart(i);
+      try{
+        document.querySelector('.cart-btn')?.animate([
+          {transform:'scale(1)'},{transform:'scale(1.12)'},{transform:'scale(1)'}
+        ],{duration:350});
+      }catch(e){}
+    }
+
+    document.addEventListener('click',e=>{
+      if(e.target.closest('.hyper-wishlist-panel'))return;
+    });
+
+    // Re-render once with wishlist controls
+    renderProducts();
+
+  </script>
+
+<script>
+document.addEventListener("DOMContentLoaded",()=>{
+
+const keywords = [
+"vuaminecraft.online",
+"Copy IP",
+"Browse Store",
+"AI Assistant",
+"MAX Effects",
+"Smart Cart",
+"VIP "
+];
+
+[...document.querySelectorAll("*")].forEach(el=>{
+
+const txt=(el.innerText||"").trim();
+
+if(keywords.some(k=>txt===k)){
+
+let target =
+el.closest("section") ||
+el.closest("div");
+
+if(target){
+target.remove();
+}
+
+}
+
+});
+
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="nd-music-player" id="ndMusicPlayer">
+  <audio id="ndRealMusic" src="music.mp3" loop preload="auto"></audio>
+  <div class="nd-music-main">
+    <div class="nd-cover">🎧</div>
+    <div class="nd-track">
+      <div class="nd-title">New Dawn Premium Soundtrack</div>
+      <div class="nd-sub" id="ndMusicStatus">Đặt file nhạc tên music.mp3 chung thư mục HTML</div>
+    </div>
+    <button class="nd-play" id="ndPlayBtn" title="Bật/tắt nhạc">▶</button>
+  </div>
+  <div class="nd-volume-row">
+    <span>🔈</span>
+    <input class="nd-volume" id="ndVolume" type="range" min="0" max="100" value="85">
+    <span>🔊</span>
+  </div>
+  <div class="nd-warning">
+    Chưa tìm thấy file <b>music.mp3</b>. Muốn nhạc hay như YouTube, tải nhạc không bản quyền rồi đặt tên là <b>music.mp3</b> cùng thư mục với file HTML.
+  </div>
+</div>
+
+
+<script id="newdawn-premium-music-script">
+(function(){
+  let playing=false;
+
+  function $(id){return document.getElementById(id)}
+
+  function updateUI(){
+    const btn=$("ndPlayBtn");
+    const audio=$("ndRealMusic");
+    const status=$("ndMusicStatus");
+    if(!btn || !audio || !status) return;
+
+    btn.textContent = playing ? "⏸" : "▶";
+    status.textContent = playing
+      ? "Đang phát nhạc nền cinematic"
+      : "Bấm ▶ để bật nhạc nền";
+  }
+
+  function setError(on){
+    const player=$("ndMusicPlayer");
+    if(player) player.classList.toggle("error",on);
+  }
+
+  async function toggleMusic(){
+    const audio=$("ndRealMusic");
+    if(!audio) return;
+
+    if(playing){
+      audio.pause();
+      playing=false;
+      updateUI();
+      return;
+    }
+
+    try{
+      audio.volume=Number($("ndVolume").value || 85)/100;
+      await audio.play();
+      playing=true;
+      setError(false);
+      updateUI();
+    }catch(err){
+      playing=false;
+      setError(true);
+      updateUI();
+    }
+  }
+
+  document.addEventListener("DOMContentLoaded",()=>{
+    if(!$("ndMusicPlayer")){
+      document.body.insertAdjacentHTML("beforeend", `
+<div class="nd-music-player" id="ndMusicPlayer">
+  <audio id="ndRealMusic" src="music.mp3" loop preload="auto"></audio>
+  <div class="nd-music-main">
+    <div class="nd-cover">🎧</div>
+    <div class="nd-track">
+      <div class="nd-title">New Dawn Premium Soundtrack</div>
+      <div class="nd-sub" id="ndMusicStatus">Đặt file nhạc tên music.mp3 chung thư mục HTML</div>
+    </div>
+    <button class="nd-play" id="ndPlayBtn" title="Bật/tắt nhạc">▶</button>
+  </div>
+  <div class="nd-volume-row">
+    <span>🔈</span>
+    <input class="nd-volume" id="ndVolume" type="range" min="0" max="100" value="85">
+    <span>🔊</span>
+  </div>
+  <div class="nd-warning">
+    Chưa tìm thấy file <b>music.mp3</b>. Muốn nhạc hay như YouTube, tải nhạc không bản quyền rồi đặt tên là <b>music.mp3</b> cùng thư mục với file HTML.
+  </div>
+</div>
+`);
+    }
+
+    const audio=$("ndRealMusic");
+    const btn=$("ndPlayBtn");
+    const vol=$("ndVolume");
+
+    if(audio){
+      audio.volume=0.85;
+      audio.addEventListener("error",()=>setError(true));
+      audio.addEventListener("canplay",()=>setError(false));
+    }
+
+    if(btn) btn.addEventListener("click",toggleMusic);
+
+    if(vol){
+      vol.addEventListener("input",()=>{
+        if(audio) audio.volume=Number(vol.value)/100;
+      });
+    }
+
+    updateUI();
+  });
+})();
+</script>
+
+
+<script id="ultra-mini-player-fix">
+document.addEventListener("DOMContentLoaded",()=>{
+  const audio=document.getElementById("ndRealMusic");
+  if(audio) audio.volume=0.85;
+  const player=document.getElementById("ndMusicPlayer");
+  if(player) player.title="Bật/tắt nhạc nền";
+});
+</script>
+
+
+<script id="newdawn-accordion-script">
+document.addEventListener("DOMContentLoaded",()=>{
+
+const sections=[
+  {title:"STORE",keywords:["store","products","popular categories"]},
+  {title:"EXCLUSIVE",keywords:["exclusive"]},
+  {title:"ROADMAP",keywords:["roadmap"]},
+  {title:"SUPPORT",keywords:["support","faq"]},
+];
+
+const allSections=[...document.querySelectorAll("section")];
+
+allSections.forEach(section=>{
+
+  const heading=section.querySelector("h1,h2,h3");
+
+  if(!heading) return;
+
+  const text=(heading.innerText||"").toLowerCase();
+
+  let matched=false;
+
+  sections.forEach(cfg=>{
+    cfg.keywords.forEach(k=>{
+      if(text.includes(k)) matched=true;
+    });
+  });
+
+  if(!matched) return;
+
+  section.classList.add("accordion-section");
+
+  const wrapper=document.createElement("div");
+  wrapper.className="accordion-content";
+
+  [...section.children].forEach(el=>{
+    if(el!==heading && !heading.contains(el)){
+      wrapper.appendChild(el);
+    }
+  });
+
+  heading.classList.add("accordion-header");
+
+  section.appendChild(wrapper);
+
+  heading.addEventListener("click",()=>{
+
+    const opened=wrapper.classList.contains("open");
+
+    document.querySelectorAll(".accordion-content").forEach(el=>{
+      el.classList.remove("open");
+    });
+
+    document.querySelectorAll(".accordion-header").forEach(el=>{
+      el.classList.remove("open");
+    });
+
+    if(!opened){
+      wrapper.classList.add("open");
+      heading.classList.add("open");
+    }
+
+  });
+
+});
+
+});
+</script>
+
+
+
+
+
+<script id="dock-music-perfect-script">
+document.addEventListener("DOMContentLoaded",()=>{
+  const dock=document.querySelector(".omega-dock");
+  const audio=document.getElementById("ndRealMusic");
+
+  if(!dock || !audio) return;
+
+  // Remove duplicate button if user reloads partial scripts.
+  document.querySelectorAll(".nd-dock-music").forEach(el=>el.remove());
+
+  const btn=document.createElement("button");
+  btn.className="nd-dock-music";
+  btn.type="button";
+  btn.title="Bật/tắt nhạc nền";
+  btn.innerHTML="🎵";
+
+  // Put it right after AI button if possible, otherwise append.
+  const aiBtn=[...dock.querySelectorAll("button")].find(b=>(b.title||"").toLowerCase().includes("assistant"));
+  if(aiBtn && aiBtn.nextSibling){
+    dock.insertBefore(btn, aiBtn.nextSibling);
+  }else{
+    dock.appendChild(btn);
+  }
+
+  audio.volume=0.85;
+
+  function sync(){
+    const playing=!audio.paused && !audio.ended;
+    btn.classList.toggle("playing", playing);
+    btn.innerHTML=playing ? "⏸" : "🎵";
+    btn.title=playing ? "Tắt nhạc nền" : "Bật nhạc nền";
+  }
+
+  btn.addEventListener("click",async()=>{
+    try{
+      if(audio.paused){
+        await audio.play();
+      }else{
+        audio.pause();
+      }
+    }catch(e){
+      alert("Chưa có file music.mp3. Hãy đặt music.mp3 cùng thư mục với file HTML.");
+    }
+    sync();
+  });
+
+  audio.addEventListener("play",sync);
+  audio.addEventListener("pause",sync);
+  audio.addEventListener("ended",sync);
+  sync();
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+<div id="ndNormalCartOverlay"></div>
+<aside id="ndNormalCart">
+  <div class="nd-normal-cart-head">
+    <h2>🛒 Giỏ hàng</h2>
+    <button class="nd-normal-cart-close" type="button" onclick="ndCloseCart()">×</button>
+  </div>
+  <div id="ndNormalCartList" class="nd-normal-cart-list"></div>
+  <div class="nd-normal-cart-bottom">
+    <div class="nd-normal-total">
+      <span>Tổng tiền</span>
+      <span id="ndNormalCartTotal">0đ</span>
+    </div>
+    <button class="nd-normal-checkout" type="button" onclick="ndCheckout()">Thanh toán</button>
+    <button class="nd-normal-clear" type="button" onclick="ndClearCart()">Xóa giỏ hàng</button>
+  </div>
+</aside>
+<div id="ndToast" class="nd-toast"></div>
+
+
+<script id="nd-normal-cart-script">
+(function(){
+  const KEY="newdawn_normal_cart_v1";
+  let cart=[];
+
+  const $=s=>document.querySelector(s);
+  const $$=s=>[...document.querySelectorAll(s)];
+
+  function parsePrice(v){
+    if(typeof v==="number") return v;
+    let s=String(v||"").trim();
+
+    // Accept forms: 199,000đ / 199.000đ / 199000 / 199k
+    if(/k$/i.test(s)) return Number(s.replace(/[^\d]/g,""))*1000;
+
+    const digits=s.replace(/[^\d]/g,"");
+    return Number(digits||0);
+  }
+
+  function formatVND(n){
+    return Number(n||0).toLocaleString("vi-VN") + "đ";
+  }
+
+  function load(){
+    try{cart=JSON.parse(localStorage.getItem(KEY)||"[]")}catch(e){cart=[]}
+    if(!Array.isArray(cart)) cart=[];
+  }
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(cart))}catch(e){}}
+
+  function updateBadges(){
+    const count=cart.reduce((s,i)=>s+(i.qty||1),0);
+    $$(".cart-count,#cart-count,#cartCount").forEach(el=>el.textContent=count);
+  }
+
+  function toast(msg){
+    const el=$("#ndToast");
+    if(!el) return;
+    el.textContent=msg;
+    el.classList.add("show");
+    clearTimeout(window.__ndToastTimer);
+    window.__ndToastTimer=setTimeout(()=>el.classList.remove("show"),1400);
+  }
+
+  function render(){
+    const list=$("#ndNormalCartList");
+    const totalEl=$("#ndNormalCartTotal");
+    updateBadges();
+    if(!list) return;
+
+    if(cart.length===0){
+      list.innerHTML='<div class="nd-normal-empty">Giỏ hàng đang trống.</div>';
+      if(totalEl) totalEl.textContent="0đ";
+      return;
+    }
+
+    list.innerHTML=cart.map((item,i)=>`
+      <div class="nd-normal-cart-item">
+        <div class="nd-normal-icon">${escapeHTML(item.icon||"🛒")}</div>
+        <div>
+          <div class="nd-normal-name">${escapeHTML(item.name||"Sản phẩm")}</div>
+          <div class="nd-normal-price">${formatVND(item.price)} × ${item.qty||1}</div>
+          <div class="nd-normal-item-bottom">
+            <div class="nd-normal-qty">
+              <button type="button" onclick="ndChangeQty(${i},-1)">−</button>
+              <b>${item.qty||1}</b>
+              <button type="button" onclick="ndChangeQty(${i},1)">+</button>
+            </div>
+            <button class="nd-normal-remove" type="button" onclick="ndRemoveItem(${i})">Xóa</button>
+          </div>
+        </div>
+      </div>
+    `).join("");
+
+    const total=cart.reduce((s,i)=>s+(parsePrice(i.price)*(i.qty||1)),0);
+    if(totalEl) totalEl.textContent=formatVND(total);
+  }
+
+  function escapeHTML(s){
+    return String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#039;"}[m]));
+  }
+
+  function productFromButton(btn){
+    const card=btn.closest(".product,.rank-card,.panel,.glass,.hero-card,.omega-mega-card,.cat") || btn.parentElement;
+
+    let name=btn.dataset.name || "";
+    let price=btn.dataset.price || "";
+    let icon=btn.dataset.icon || "";
+
+    if(card){
+      if(!name){
+        const n=card.querySelector("h3,h2,b,strong,.product-name");
+        name=n?n.textContent.trim():"";
+      }
+      if(!price){
+        const p=card.querySelector(".price,[data-price]");
+        price=p?p.textContent.trim():"";
+      }
+      if(!icon){
+        const ic=card.querySelector(".p-img,.cat-icon,.hi,.modal-icon");
+        icon=ic?ic.textContent.trim().slice(0,2):"";
+      }
+    }
+
+    if(!name) name="Sản phẩm New Dawn";
+    if(!icon) icon="🛒";
+
+    // If no price found, keep 0đ instead of wrong fake values
+    return {name,price:parsePrice(price),icon,qty:1};
+  }
+
+  window.ndAddCart=function(item){
+    if(!item || typeof item!=="object") item={name:String(item||"Sản phẩm"),price:0,icon:"🛒"};
+    const clean={
+      name:item.name||"Sản phẩm New Dawn",
+      price:parsePrice(item.price),
+      icon:item.icon||"🛒",
+      qty:1
+    };
+
+    const found=cart.find(x=>x.name===clean.name && x.price===clean.price);
+    if(found) found.qty=(found.qty||1)+1;
+    else cart.push(clean);
+
+    save();
+    render();
+    toast("Đã thêm vào giỏ hàng");
+    // IMPORTANT: Do NOT open cart automatically.
+  };
+
+  window.addToCart=function(item){ndAddCart(item)};
+  window.addCart=function(item){ndAddCart(item)};
+
+  window.ndOpenCart=function(){
+    $("#ndNormalCartOverlay")?.classList.add("open");
+    $("#ndNormalCart")?.classList.add("open");
+    document.body.classList.add("nd-cart-open");
+    render();
+  };
+  window.ndCloseCart=function(){
+    $("#ndNormalCartOverlay")?.classList.remove("open");
+    $("#ndNormalCart")?.classList.remove("open");
+    document.body.classList.remove("nd-cart-open");
+  };
+  window.openCart=function(){ndOpenCart()};
+  window.closeCart=function(){ndCloseCart()};
+
+  window.ndChangeQty=function(i,d){
+    if(!cart[i]) return;
+    cart[i].qty=(cart[i].qty||1)+d;
+    if(cart[i].qty<=0) cart.splice(i,1);
+    save();render();
+  };
+  window.ndRemoveItem=function(i){
+    cart.splice(i,1);
+    save();render();
+  };
+  window.ndClearCart=function(){
+    cart=[];
+    save();render();
+  };
+  window.ndCheckout=function(){
+    alert("Đây là checkout demo. Muốn thanh toán thật cần backend + cổng thanh toán.");
+  };
+
+  function patchButtons(){
+    $$("button,a").forEach(btn=>{
+      if(btn.dataset.ndNormalCartPatched==="1") return;
+
+      const text=(btn.textContent||"").trim().toLowerCase();
+      const onclick=(btn.getAttribute("onclick")||"").toLowerCase();
+      const title=(btn.getAttribute("title")||"").toLowerCase();
+
+      const isOpenCart =
+        text==="🛒" ||
+        text.includes("cart") ||
+        text.includes("giỏ") ||
+        title.includes("cart") ||
+        onclick.includes("opencart");
+
+      if(isOpenCart){
+        btn.dataset.ndNormalCartPatched="1";
+        btn.addEventListener("click",e=>{
+          e.preventDefault();
+          e.stopImmediatePropagation();
+          ndOpenCart();
+        },true);
+        return;
+      }
+
+      const isBuy =
+        text.includes("mua") ||
+        text.includes("buy") ||
+        text.includes("thêm vào giỏ") ||
+        onclick.includes("addtocart") ||
+        onclick.includes("addcart");
+
+      if(isBuy){
+        btn.dataset.ndNormalCartPatched="1";
+        btn.addEventListener("click",e=>{
+          e.preventDefault();
+          e.stopImmediatePropagation();
+          ndAddCart(productFromButton(btn));
+        },true);
+      }
+    });
+  }
+
+  document.addEventListener("DOMContentLoaded",()=>{
+    load();
+
+    if(!$("#ndNormalCart")){
+      document.body.insertAdjacentHTML("beforeend", `
+<div id="ndNormalCartOverlay"></div>
+<aside id="ndNormalCart">
+  <div class="nd-normal-cart-head">
+    <h2>🛒 Giỏ hàng</h2>
+    <button class="nd-normal-cart-close" type="button" onclick="ndCloseCart()">×</button>
+  </div>
+  <div id="ndNormalCartList" class="nd-normal-cart-list"></div>
+  <div class="nd-normal-cart-bottom">
+    <div class="nd-normal-total">
+      <span>Tổng tiền</span>
+      <span id="ndNormalCartTotal">0đ</span>
+    </div>
+    <button class="nd-normal-checkout" type="button" onclick="ndCheckout()">Thanh toán</button>
+    <button class="nd-normal-clear" type="button" onclick="ndClearCart()">Xóa giỏ hàng</button>
+  </div>
+</aside>
+<div id="ndToast" class="nd-toast"></div>
+`);
+    }
+
+    $("#ndNormalCartOverlay")?.addEventListener("click",ndCloseCart);
+    render();
+    patchButtons();
+
+    setTimeout(patchButtons,700);
+    setTimeout(patchButtons,2000);
+  });
+})();
+</script>
+
+
+<button class="nd-auth-fab" id="ndAuthFab" type="button" onclick="NDShop.openAccount()">👤 Đăng nhập</button>
+<div class="nd-pro-modal" id="ndAccountModal"><div class="nd-pro-box"><div class="nd-pro-head"><h2 id="ndAccountTitle">Tài khoản New Dawn</h2><button class="nd-pro-x" type="button" onclick="NDShop.closeAccount()">×</button></div><div class="nd-pro-body"><div class="nd-pro-tabs" id="ndAuthTabs"><button id="ndLoginTab" class="active" type="button" onclick="NDShop.setMode('login')">Đăng nhập</button><button id="ndRegisterTab" type="button" onclick="NDShop.setMode('register')">Tạo tài khoản</button></div><form class="nd-pro-form" id="ndAuthForm"><input id="ndEmail" type="email" placeholder="Email" autocomplete="email"><input id="ndUsername" placeholder="Username" autocomplete="username"><input id="ndMinecraftName" placeholder="Tên Minecraft nhận hàng" autocomplete="off"><input id="ndPassword" type="password" placeholder="Mật khẩu" autocomplete="current-password"><button class="nd-pro-primary" type="submit">Tiếp tục</button></form><div id="ndProfilePanel" style="display:none"><div class="nd-pro-profile"><div><span>Email</span><b id="ndProfileEmail">...</b></div><div><span>Username</span><b id="ndProfileUsername">...</b></div><div><span>Tên Minecraft</span><b id="ndProfileMc">...</b></div></div><div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px"><button class="nd-pro-secondary" type="button" onclick="NDShop.loadOrders()">📜 Lịch sử đơn</button><button class="nd-pro-secondary" type="button" onclick="NDShop.logout()">🚪 Đăng xuất</button></div><div class="nd-order-list" id="ndOrderList" style="margin-top:12px"></div></div><small class="nd-pro-note">Tên Minecraft dùng để hệ thống tự trao rank/coin/key sau khi PayOS báo thanh toán thành công.</small></div></div></div>
+<div class="nd-pro-modal" id="ndCheckoutModal"><div class="nd-pro-box"><div class="nd-pro-head"><h2>Xác nhận thanh toán</h2><button class="nd-pro-x" type="button" onclick="NDShop.closeCheckout()">×</button></div><div class="nd-pro-body"><div class="nd-pay-confirm"><div>Người nhận: <strong id="ndPayMc">...</strong></div><div>Tổng tiền: <strong id="ndPayTotal">0đ</strong></div><small>Kiểm tra đúng tên Minecraft rồi hãy tạo QR chuyển khoản.</small></div><div id="ndPayItems" class="nd-order-list"></div><button class="nd-pro-primary" type="button" onclick="NDShop.createPayment()">Tạo QR chuyển khoản PayOS</button><button class="nd-pro-secondary" type="button" onclick="NDShop.closeCheckout()">Quay lại</button></div></div></div><div id="ndToastPro" class="nd-toast-pro"></div>
+
+
+<script id="nd-real-shop-pro-client">
+window.NDShop=(function(){const TOKEN_KEY="newdawn_realshop_token";const CART_KEYS=["newdawn_normal_cart_v1","newdawn_cart","cart","nd_cart"];let mode="login",currentUser=null,checkoutCart=[];const $=id=>document.getElementById(id);const money=n=>Number(n||0).toLocaleString("vi-VN")+"đ";function toast(msg){const el=$("ndToastPro");if(!el)return alert(msg);el.textContent=msg;el.classList.add("show");clearTimeout(window.__ndToastPro);window.__ndToastPro=setTimeout(()=>el.classList.remove("show"),1800)}function token(){return localStorage.getItem(TOKEN_KEY)||""}async function api(path,opts={}){const headers=Object.assign({"Content-Type":"application/json"},opts.headers||{});if(token())headers.Authorization="Bearer "+token();const res=await fetch(path,Object.assign({},opts,{headers}));const data=await res.json().catch(()=>({}));if(!res.ok)throw new Error(data.error||"API lỗi.");return data}function getCart(){for(const key of CART_KEYS){try{const arr=JSON.parse(localStorage.getItem(key)||"[]");if(Array.isArray(arr)&&arr.length)return arr}catch(e){}}for(const k of Object.keys(window)){try{if(k.toLowerCase().includes("cart")&&Array.isArray(window[k])&&window[k].length)return window[k]}catch(e){}}return[]}function normalizeCart(cart){return cart.map(x=>({id:x.id||x.productId||"",name:x.name||x.title||"New Dawn Item",price:Number(String(x.price||0).replace(/[^\d]/g,""))||0,icon:x.icon||x.emoji||"🛒",qty:Number(x.qty||x.quantity||1)||1})).filter(x=>x.price>0)}function updateUI(){const fab=$("ndAuthFab");if(fab)fab.textContent=currentUser?"✅ "+(currentUser.minecraftName||currentUser.username):"👤 Đăng nhập";const authForm=$("ndAuthForm"),tabs=$("ndAuthTabs"),profile=$("ndProfilePanel");if(authForm)authForm.style.display=currentUser?"none":"grid";if(tabs)tabs.style.display=currentUser?"none":"grid";if(profile)profile.style.display=currentUser?"block":"none";if(currentUser){$("ndProfileEmail").textContent=currentUser.email||"";$("ndProfileUsername").textContent=currentUser.username||"";$("ndProfileMc").textContent=currentUser.minecraftName||"";$("ndAccountTitle").textContent="Tài khoản New Dawn"}else{$("ndAccountTitle").textContent=mode==="login"?"Đăng nhập":"Tạo tài khoản"}}async function loadMe(){if(!token()){currentUser=null;updateUI();return}try{const data=await api("/api/me");currentUser=data.user}catch(e){localStorage.removeItem(TOKEN_KEY);currentUser=null}updateUI()}async function authSubmit(e){e.preventDefault();const payload={email:$("ndEmail").value.trim(),username:$("ndUsername").value.trim(),minecraftName:$("ndMinecraftName").value.trim(),password:$("ndPassword").value};try{const data=await api(mode==="login"?"/api/auth/login":"/api/auth/register",{method:"POST",body:JSON.stringify(payload)});localStorage.setItem(TOKEN_KEY,data.token);currentUser=data.user;updateUI();toast(mode==="login"?"Đăng nhập thành công":"Tạo tài khoản thành công");await loadOrders()}catch(err){toast(err.message)}}function setMode(m){mode=m;$("ndLoginTab")?.classList.toggle("active",m==="login");$("ndRegisterTab")?.classList.toggle("active",m==="register");if($("ndAccountTitle"))$("ndAccountTitle").textContent=m==="login"?"Đăng nhập":"Tạo tài khoản";if($("ndMinecraftName"))$("ndMinecraftName").style.display=m==="login"?"none":"block";if($("ndUsername"))$("ndUsername").placeholder=m==="login"?"Email hoặc username":"Username";if($("ndEmail"))$("ndEmail").style.display=m==="login"?"none":"block"}function openAccount(){$("ndAccountModal")?.classList.add("open");loadMe()}function closeAccount(){$("ndAccountModal")?.classList.remove("open")}async function loadOrders(){if(!currentUser)return;const box=$("ndOrderList");if(!box)return;box.innerHTML="<small class='nd-pro-note'>Đang tải đơn hàng...</small>";try{const data=await api("/api/orders");if(!data.orders.length){box.innerHTML="<small class='nd-pro-note'>Chưa có đơn hàng nào.</small>";return}box.innerHTML=data.orders.map(o=>`<div class="nd-order-card"><b>#${o.orderCode} · ${money(o.amount)}</b><span class="nd-status">${o.status}</span><small>${new Date(o.createdAt).toLocaleString("vi-VN")}</small>${o.checkoutUrl&&o.status==="PENDING"?`<a class="nd-pro-secondary" href="${o.checkoutUrl}">Tiếp tục thanh toán</a>`:""}</div>`).join("")}catch(err){box.innerHTML="<small class='nd-pro-note'>"+err.message+"</small>"}}function logout(){localStorage.removeItem(TOKEN_KEY);currentUser=null;updateUI();toast("Đã đăng xuất")}async function checkout(){if(!currentUser){openAccount();toast("Đăng nhập trước khi thanh toán.");return}checkoutCart=normalizeCart(getCart());if(!checkoutCart.length){toast("Giỏ hàng đang trống hoặc sản phẩm chưa có giá.");return}const total=checkoutCart.reduce((s,x)=>s+x.price*x.qty,0);$("ndPayMc").textContent=currentUser.minecraftName||currentUser.username;$("ndPayTotal").textContent=money(total);$("ndPayItems").innerHTML=checkoutCart.map(i=>`<div class="nd-order-card"><b>${i.icon||"🛒"} ${i.name}</b><small>${money(i.price)} × ${i.qty}</small></div>`).join("");$("ndCheckoutModal").classList.add("open")}function closeCheckout(){$("ndCheckoutModal")?.classList.remove("open")}async function createPayment(){try{const data=await api("/api/orders",{method:"POST",body:JSON.stringify({items:checkoutCart})});if(data.checkoutUrl)window.location.href=data.checkoutUrl;else toast("Không nhận được link PayOS.")}catch(err){toast(err.message)}}window.ndCheckout=checkout;document.addEventListener("DOMContentLoaded",()=>{setMode("login");$("ndAuthForm")?.addEventListener("submit",authSubmit);$("ndAccountModal")?.addEventListener("click",e=>{if(e.target===$("ndAccountModal"))closeAccount()});$("ndCheckoutModal")?.addEventListener("click",e=>{if(e.target===$("ndCheckoutModal"))closeCheckout()});loadMe();document.addEventListener("click",function(e){const btn=e.target.closest("button,a");if(!btn)return;const text=(btn.textContent||"").toLowerCase(),onclick=(btn.getAttribute("onclick")||"").toLowerCase();if((text.includes("thanh toán")||text.includes("checkout")||onclick.includes("checkout"))&&!onclick.includes("ndshop")&&!btn.closest("#ndCheckoutModal")){e.preventDefault();checkout()}},true)});return{setMode,openAccount,closeAccount,loadOrders,logout,checkout,closeCheckout,createPayment}})();
+</script>
+
+</body>
+</html>
